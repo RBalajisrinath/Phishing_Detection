@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard AI - Phishing DNA Analysis</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Share Tech Mono', 'Courier New', monospace;
+            background: #0a0a1a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .dna-bg {
+            position: fixed; top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 0; opacity: 0.25;
+        }
+
+        .container {
+            position: relative; z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header { text-align: center; margin-bottom: 40px; }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8em;
+            font-weight: 900;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, #00d4ff, #00ff88, #00d4ff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradShift 3s ease infinite;
+            margin-bottom: 10px;
+        }
+
+        @keyframes gradShift {
+            0% { background-position: 0% center; }
+            50% { background-position: 100% center; }
+            100% { background-position: 0% center; }
+        }
+
+        .subtitle { color: #888; font-size: 1.05em; letter-spacing: 1px; }
+
+        .analysis-box {
+            background: rgba(22, 33, 62, 0.85);
+            border: 1px solid #00d4ff;
+            border-radius: 12px;
+            padding: 28px 24px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            align-items: stretch;
+        }
+
+        .url-input {
+            flex: 1;
+            padding: 14px 18px;
+            font-size: 1.05em;
+            font-family: 'Share Tech Mono', monospace;
+            background: #0a0a1a;
+            border: 2px solid #333;
+            border-radius: 8px;
+            color: #00ff88;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .url-input:focus {
+            border-color: #00d4ff;
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.25);
+        }
+
+        .url-input::placeholder { color: #555; }
+
+        .btn-group {
+            display: flex; gap: 10px;
+            align-items: stretch;
+        }
+
+        .analyze-btn {
+            padding: 14px 28px;
+            font-size: 1em;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            border: none;
+            border-radius: 8px;
+            color: #0a0a1a;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            white-space: nowrap;
+        }
+
+        .analyze-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4); }
+        .analyze-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+        .quick-btn {
+            padding: 14px 20px;
+            font-size: 0.9em;
+            font-family: 'Orbitron', sans-serif;
+            background: transparent;
+            border: 2px solid #00d4ff;
+            border-radius: 8px;
+            color: #00d4ff;
+            cursor: pointer;
+            transition: background 0.3s;
+            white-space: nowrap;
+        }
+
+        .quick-btn:hover { background: rgba(0, 212, 255, 0.1); }
+
+        .loading { display: none; text-align: center; padding: 40px; }
+        .loading.active { display: block; }
+
+        .dna-loader {
+            width: 50px; height: 50px;
+            margin: 0 auto 16px;
+            border: 3px solid #333;
+            border-top-color: #00d4ff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .loading-text { color: #00d4ff; font-size: 1.1em; }
+
+        .results { display: none; }
+        .results.active { display: block; }
+
+        .verdict-box {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        .verdict-box.phishing {
+            background: linear-gradient(135deg, rgba(255,0,0,0.15), rgba(255,68,68,0.15));
+            border: 2px solid #ff4444;
+        }
+
+        .verdict-box.suspicious {
+            background: linear-gradient(135deg, rgba(255,170,0,0.15), rgba(255,200,0,0.15));
+            border: 2px solid #ffaa00;
+        }
+
+        .verdict-box.safe {
+            background: linear-gradient(135deg, rgba(0,255,136,0.15), rgba(0,200,100,0.15));
+            border: 2px solid #00ff88;
+        }
+
+        .verdict-icon { font-size: 3.5em; margin-bottom: 10px; }
+
+        .verdict-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8em;
+            font-weight: 700;
+        }
+
+        .verdict-confidence { font-size: 1.1em; color: #aaa; margin-top: 8px; }
+
+        .section {
+            background: rgba(22, 33, 62, 0.6);
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-family: 'Orbitron', sans-serif;
+            color: #00d4ff;
+            font-size: 1.15em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before { color: #00ff88; font-size: 1.1em; }
+        .section-title[data-icon]::before { content: attr(data-icon); }
+
+        .gene-table {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .gene-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 14px;
+            background: #0a0a1a;
+            border-radius: 8px;
+            border-left: 4px solid #333;
+        }
+
+        .gene-row.safe { border-left-color: #00ff88; }
+        .gene-row.warning { border-left-color: #ffaa00; }
+        .gene-row.danger { border-left-color: #ff4444; }
+
+        .gene-label {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8em;
+            color: #00d4ff;
+            min-width: 80px;
+            text-transform: uppercase;
+        }
+
+        .gene-seq {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 0.95em;
+            flex: 1;
+        }
+
+        .gene-seq .nuc-A { color: #00ff88; }
+        .gene-seq .nuc-T { color: #ff4444; }
+        .gene-seq .nuc-C { color: #00d4ff; }
+        .gene-seq .nuc-G { color: #ffaa00; }
+
+        .gene-bar {
+            width: 80px;
+            height: 8px;
+            background: #222;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .gene-bar-fill {
+            height: 100%;
+            border-radius: 4px;
+            transition: width 0.5s;
+        }
+
+        .gene-bar-fill.safe { background: #00ff88; }
+        .gene-bar-fill.warning { background: #ffaa00; }
+        .gene-bar-fill.danger { background: #ff4444; }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .stat-item {
+            background: #0a0a1a;
+            padding: 14px 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.3em;
+            color: #00d4ff;
+            margin-bottom: 4px;
+        }
+
+        .stat-label { color: #888; font-size: 0.8em; }
+
+        .gene-list { display: flex; flex-direction: column; gap: 10px; }
+
+        .gene-item {
+            background: #0a0a1a;
+            padding: 14px;
+            border-radius: 8px;
+            border-left: 4px solid #ff4444;
+        }
+
+        .gene-item.suspicious { border-left-color: #ffaa00; }
+
+        .gene-name { font-weight: 700; color: #ff4444; margin-bottom: 4px; }
+        .gene-item.suspicious .gene-name { color: #ffaa00; }
+
+        .gene-explanation { color: #888; font-size: 0.9em; }
+
+        .recommendation {
+            background: #0a0a1a;
+            padding: 12px 14px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            color: #ccc;
+            font-size: 0.95em;
+            border-left: 3px solid #00ff88;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #555;
+            font-size: 0.85em;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            .input-group { flex-direction: column; }
+            .btn-group { justify-content: stretch; }
+            .analyze-btn, .quick-btn { flex: 1; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .logo { font-size: 2em; }
+        }
+    </style>
+</head>
+<body>
+    <canvas class="dna-bg" id="dnaCanvas"></canvas>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">&#9878; PhishGuard AI</div>
+            <div class="subtitle">Advanced Phishing Detection with DNA Analysis</div>
+        </div>
+
+        <div class="analysis-box">
+            <div class="input-group">
+                <input type="text" class="url-input" id="urlInput"
+                       placeholder="Enter URL to analyze (e.g., https://example.com)">
+                <div class="btn-group">
+                    <button class="analyze-btn" id="analyzeBtn" onclick="analyzeURL()">
+                        &#128269; Analyze
+                    </button>
+                    <button class="quick-btn" id="quickBtn" onclick="quickCheck()">
+                        Quick Check
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="dna-loader"></div>
+            <div class="loading-text">&#9881; Analyzing URL DNA...</div>
+        </div>
+
+        <div class="results" id="results">
+            <div class="verdict-box" id="verdictBox">
+                <div class="verdict-icon" id="verdictIcon"></div>
+                <div class="verdict-text" id="verdictText"></div>
+                <div class="verdict-confidence" id="verdictConfidence"></div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" data-icon="&#129516;"> DNA Sequence Analysis</div>
+                <div class="gene-table" id="geneTable"></div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="mutationScore">-</div>
+                        <div class="stat-label">Mutation Score</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="entropyProfile">-</div>
+                        <div class="stat-label">Entropy Profile</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="geneCount">-</div>
+                        <div class="stat-label">Gene Count</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="suspiciousGenes">-</div>
+                        <div class="stat-label">Suspicious Genes</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" data-icon="&#9888;&#65039;"> Detected Threats</div>
+                <div class="gene-list" id="geneList"></div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" data-icon="&#128737;"> Recommendations</div>
+                <div id="recommendations"></div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" data-icon="&#129504;"> AI Analysis</div>
+                <div id="ragAnalysis" style="color:#aaa; line-height:1.6;"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            PhishGuard AI &mdash; Powered by DNA Analysis, URL-BERT, and PhishRAG<br>
+            Novel Phishing Detection System
+        </div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('dnaCanvas');
+        const ctx = canvas.getContext('2d');
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        let t = 0;
+        function drawDNA() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            const cx = canvas.width / 2;
+            for (let y = 0; y < canvas.height; y += 18) {
+                const x1 = cx + Math.sin(y * 0.02 + t) * 100;
+                const x2 = cx + Math.sin(y * 0.02 + t + Math.PI) * 100;
+                ctx.beginPath(); ctx.arc(x1, y, 2.5, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(0,212,255,0.45)'; ctx.fill();
+                ctx.beginPath(); ctx.arc(x2, y, 2.5, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(0,255,136,0.45)'; ctx.fill();
+                if (y % 36 === 0) {
+                    ctx.beginPath(); ctx.moveTo(x1, y); ctx.lineTo(x2, y);
+                    ctx.strokeStyle = 'rgba(100,100,100,0.25)'; ctx.stroke();
+                }
+            }
+            t += 0.02;
+            requestAnimationFrame(drawDNA);
+        }
+        drawDNA();
+
+        async function analyzeURL() {
+            const url = document.getElementById('urlInput').value.trim();
+            if (!url) { alert('Please enter a URL'); return; }
+
+            document.getElementById('loading').classList.add('active');
+            document.getElementById('results').classList.remove('active');
+            document.getElementById('analyzeBtn').disabled = true;
+
+            try {
+                const r = await fetch('/analyze', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url })
+                });
+                const data = await r.json();
+                if (data.error) throw new Error(data.error);
+                displayResults(data);
+            } catch (e) {
+                alert('Error: ' + e.message);
+            } finally {
+                document.getElementById('loading').classList.remove('active');
+                document.getElementById('analyzeBtn').disabled = false;
+            }
+        }
+
+        async function quickCheck() {
+            const url = document.getElementById('urlInput').value.trim();
+            if (!url) { alert('Please enter a URL'); return; }
+
+            document.getElementById('loading').classList.add('active');
+
+            try {
+                const r = await fetch('/quick-check', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url })
+                });
+                const data = await r.json();
+                if (data.error) throw new Error(data.error);
+
+                const vb = document.getElementById('verdictBox');
+                const ph = data.verdict.includes('PHISHING');
+                const sp = data.verdict.includes('SUSPICIOUS') || data.verdict.includes('QUESTIONABLE');
+                vb.className = 'verdict-box ' + (ph ? 'phishing' : sp ? 'suspicious' : 'safe');
+                document.getElementById('verdictIcon').textContent = ph ? '\u{1F6A8}' : sp ? '\u26A0\uFE0F' : '\u2705';
+                document.getElementById('verdictText').textContent = data.verdict;
+                document.getElementById('verdictConfidence').textContent = 'Confidence: ' + (data.confidence * 100).toFixed(1) + '%';
+                document.getElementById('results').classList.add('active');
+            } catch (e) {
+                alert('Error: ' + e.message);
+            } finally {
+                document.getElementById('loading').classList.remove('active');
+            }
+        }
+
+        function displayResults(data) {
+            const vb = document.getElementById('verdictBox');
+            const ph = data.verdict.includes('PHISHING');
+            const sp = data.verdict.includes('SUSPICIOUS') || data.verdict.includes('QUESTIONABLE');
+            vb.className = 'verdict-box ' + (ph ? 'phishing' : sp ? 'suspicious' : 'safe');
+
+            document.getElementById('verdictIcon').textContent = ph ? '\u{1F6A8}' : sp ? '\u26A0\uFE0F' : '\u2705';
+            document.getElementById('verdictText').textContent = data.verdict;
+            document.getElementById('verdictConfidence').textContent =
+                'Confidence: ' + (data.confidence * 100).toFixed(1) + '% | Risk Level: ' + (data.risk_level || 'N/A');
+
+            // Gene table
+            const gt = document.getElementById('geneTable');
+            gt.innerHTML = '';
+            if (data.dna && data.dna.genes) {
+                data.dna.genes.forEach(g => {
+                    const cls = g.suspiciousness > 0.7 ? 'danger' : g.suspiciousness > 0.4 ? 'warning' : 'safe';
+                    const pct = Math.min(100, Math.round(g.suspiciousness * 100));
+                    const row = document.createElement('div');
+                    row.className = 'gene-row ' + cls;
+                    row.innerHTML = '<div class="gene-label">' + g.name + '</div>' +
+                        '<div class="gene-seq">' + colorNucleotides(g.sequence) + '</div>' +
+                        '<div class="gene-bar"><div class="gene-bar-fill ' + cls + '" style="width:' + pct + '%"></div></div>';
+                    gt.appendChild(row);
+                });
+            } else {
+                gt.innerHTML = '<div class="gene-row safe"><div class="gene-label">No DNA</div><div class="gene-seq" style="color:#888;">Analysis not available</div></div>';
+            }
+
+            document.getElementById('mutationScore').textContent = data.dna ? data.dna.mutation_score.toFixed(2) : '-';
+            document.getElementById('entropyProfile').textContent = data.dna && data.dna.entropy_profile !== undefined ? data.dna.entropy_profile.toFixed(2) : '-';
+            document.getElementById('geneCount').textContent = data.dna ? data.dna.gene_count : '-';
+            document.getElementById('suspiciousGenes').textContent = data.dna ? data.dna.suspicious_genes : '-';
+
+            const gl = document.getElementById('geneList');
+            gl.innerHTML = '';
+            if (data.risk_factors && data.risk_factors.length > 0) {
+                data.risk_factors.forEach(f => {
+                    const d = document.createElement('div');
+                    d.className = 'gene-item' + (f.severity === 'high' ? ' suspicious' : '');
+                    d.innerHTML = '<div class="gene-name">' + f.factor + '</div>' +
+                        '<div class="gene-explanation">' + f.description + ' [' + f.severity + ']</div>';
+                    gl.appendChild(d);
+                });
+            } else if (data.ml_features && data.ml_features.url_length) {
+                [{ n: 'URL Length', v: data.ml_features.url_length },
+                 { n: 'Dots', v: data.ml_features.dots },
+                 { n: 'Hyphens', v: data.ml_features.hyphens },
+                 { n: 'Digits', v: data.ml_features.digit_count }
+                ].forEach(f => {
+                    const d = document.createElement('div');
+                    d.className = 'gene-item';
+                    d.innerHTML = '<div class="gene-name">' + f.n + '</div>' +
+                        '<div class="gene-explanation">Value: ' + f.v + '</div>';
+                    gl.appendChild(d);
+                });
+            } else {
+                gl.innerHTML = '<div style="color:#00ff88;">No risk factors detected</div>';
+            }
+
+            const recs = document.getElementById('recommendations');
+            recs.innerHTML = '';
+            const items = data.recommendations || [];
+            (data.risk_factors || []).forEach(f => {
+                const d = document.createElement('div');
+                d.className = 'recommendation';
+                d.textContent = '[' + f.severity.toUpperCase() + '] ' + f.factor + ': ' + f.description;
+                recs.appendChild(d);
+            });
+            items.forEach(rec => {
+                const d = document.createElement('div');
+                d.className = 'recommendation';
+                d.textContent = rec;
+                recs.appendChild(d);
+            });
+
+            const llmText = data.llm_analysis || (data.rag && data.rag.llm_analysis) || '';
+            if (llmText) document.getElementById('ragAnalysis').textContent = llmText;
+
+            document.getElementById('results').classList.add('active');
+        }
+
+        document.getElementById('urlInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') analyzeURL();
+        });
+
+        function colorNucleotides(seq) {
+            if (!seq) return '';
+            var out = '';
+            for (var i = 0; i < seq.length; i++) {
+                var c = seq[i];
+                if (c === 'A') out += '<span class="nuc-A">A</span>';
+                else if (c === 'T') out += '<span class="nuc-T">T</span>';
+                else if (c === 'C') out += '<span class="nuc-C">C</span>';
+                else if (c === 'G') out += '<span class="nuc-G">G</span>';
+                else out += c;
+            }
+            return out;
+        }
+    </script>
+</body>
+</html>
