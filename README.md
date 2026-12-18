@@ -1,242 +1,105 @@
-# PhishGuard AI - Phishing Detection with DNA Analysis
+# PhishGuard AI - Phishing URL Detection (AI/ML Project)
 
-## Revolutionary Phishing Detection System
+PhishGuard AI is a phishing URL detection project that combines **machine learning models**, **rule-based URL/security analysis**, and an optional **local LLM (Ollama)** explanation layer.
 
-PhishGuard AI is a **UNIQUE** and **NOVEL** phishing detection system that combines:
-- **Phishing DNA Encoder** - Treats URLs like genetic sequences (patent-worthy)
-- **URL-BERT** - Custom transformer pre-trained on URL patterns
-- **PhishRAG** - Multi-modal RAG for threat intelligence
-- **Threat Evolution Engine** - Tracks how phishing patterns mutate
-- **DNA Explainer** - Explainable AI showing malicious "genes"
+## What this project includes (AI/ML)
 
-**This system is ONE-OF-A-KIND and doesn't exist anywhere else.**
+### ML / DL models
+- **RNN/LSTM URL classifier (TensorFlow/Keras)**  
+  - Trained in `Phishing_Detect_RNN.ipynb` (Embedding + LSTM + structured features).
+  - Artifacts: `rnn_phishing_model.h5`, `tokenizer.pkl`, `scaler.pkl`.
+- **Custom PyTorch models (implemented in `novel/`)**
+  - `url_bert.py` – URL-BERT style transformer (character-level) for URL classification.
+  - `phish_llm.py` – PhishLLM (custom transformer for phishing URL/threat patterns).
+  - `dna_embeddings.py` – DNA-inspired URL embedding model.
+  - `phish_rag_v2.py` – experimental RAG/retrieval architecture (knowledge graph + DNA index).
+- **Saved model artifacts (`models/`)**
+  - `phish_llm_pretrained.pt`, `phish_llm_finetuned.pt`
+  - `dna_embeddings.pt`
+  - `phish_rag_v2/` (`model.pt`, `dna_vectors.npy`, `dna_metadata.json`, `knowledge_graph.json`)
 
----
+### LLM used
+- **Ollama `llama3.2:1b`** (local LLM) for human-readable risk explanation (`core/real_analyzer.py`, and optional RAG analysis in `novel/phish_rag.py`).
 
-## Key Innovations
+### Feature engineering / analysis components
+- URL feature extraction (`core/feature_extractor.py`)
+- DNA-style URL encoding (`novel/dna_encoder.py`)
+- Rule-based + dataset-assisted URL risk analyzer (`core/real_analyzer.py`, `core/dataset_integration.py`)
+- WAF-style input threat scanning (`core/waf.py`)
 
-### 1. Phishing DNA Encoding (NOVEL)
-URLs are converted into biological DNA-like representations:
-- Each URL component becomes a "gene"
-- Genes have characteristics (entropy, suspiciousness, type)
-- Enables genetic distance calculations between URLs
-- Shows exactly which parts of a URL are malicious
+## How prediction works (current app)
+- The Flask app (`app.py`) returns:
+  - **Rule-based/security analysis** verdict (primary response)
+  - **ML predictor output** (RNN/URL-BERT/DNA-feature based, when available)
+  - **DNA encoding/evolution metadata**
+  - **LLM explanation** (if Ollama is running)
 
-### 2. URL-BERT (Custom Transformer)
-A BERT model trained specifically on URL sequences:
-- Character-level tokenization for URLs
-- Smaller than BERT-base (256 hidden, 4 heads, 4 layers)
-- Pre-trained using Masked URL Prediction
-- Fine-tuned for Phishing Classification
+This makes the system hybrid (ML + rules + LLM explanation), which is useful for both detection and explainability.
 
-### 3. PhishRAG (Multi-Modal RAG)
-Retrieves from multiple knowledge sources:
-- DNA Pattern Store - Similar phishing URL patterns
-- Threat Intelligence Store - Known threat campaigns
-- Evolution Pattern Store - How threats evolve
+## Project structure (actual)
 
-### 4. Threat Evolution Engine
-Tracks phishing pattern evolution like biological evolution:
-- Records new phishing patterns
-- Detects emerging threats
-- Tracks pattern mutations
-- Predicts future evolution
-
-### 5. DNA Explainer (Explainable AI)
-Generates detailed explanations:
-- Shows which "genes" are malicious
-- Explains why each gene is suspicious
-- Provides similar known threats
-- Gives actionable recommendations
-
----
-
-## System Architecture
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    PhishGuard AI                            │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐  │
-│  │   Phishing   │    │   URL-BERT   │    │   PhishRAG   │  │
-│  │  DNA Encoder │    │   (Custom    │    │  (Multi-     │  │
-│  │   (NOVEL)    │    │  Transformer)│    │   Modal RAG) │  │
-│  └──────┬───────┘    └──────┬───────┘    └──────┬───────┘  │
-│         │                   │                   │           │
-│         └───────────────────┼───────────────────┘           │
-│                             │                               │
-│                    ┌────────▼────────┐                      │
-│                    │  Threat         │                      │
-│                    │  Evolution      │                      │
-│                    │  Engine         │                      │
-│                    └────────┬────────┘                      │
-│                             │                               │
-│                    ┌────────▼────────┐                      │
-│                    │  DNA Explainer  │                      │
-│                    │  (Explainable)  │                      │
-│                    └─────────────────┘                      │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+```text
+Phishingdetectionok/
+├── app.py                         # Flask app / API endpoints
+├── core/
+│   ├── predictor.py               # ML predictor (RNN/URL-BERT/DNA scoring)
+│   ├── real_analyzer.py           # Rule-based + dataset + Ollama explanation
+│   ├── feature_extractor.py       # URL feature extraction
+│   ├── dataset_integration.py     # Dataset-driven pattern stats
+│   ├── waf.py                     # WAF-style scanning
+│   └── security.py                # Validation/rate-limit/audit helpers
+├── novel/
+│   ├── dna_encoder.py
+│   ├── url_bert.py
+│   ├── phish_llm.py
+│   ├── dna_embeddings.py
+│   ├── phish_rag.py
+│   ├── phish_rag_v2.py
+│   ├── evolution_engine.py
+│   └── explainer.py
+├── training/
+│   ├── train_all.py
+│   └── train_new_models.py
+├── data/
+│   └── dataset_phishing.csv
+├── models/                        # Saved model artifacts
+├── templates/                     # UI templates
+├── static/                        # Frontend assets
+├── Phishing_Detect_RNN.ipynb      # RNN/LSTM training notebook
+├── rnn_phishing_model.h5          # Trained RNN model
+├── tokenizer.pkl
+├── scaler.pkl
+└── requirements.txt
 ```
 
----
+## Setup
 
-## Quick Start
-
-### 1. Install Dependencies
-
+### 1. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Install Ollama (for local LLM)
-
+### 2. (Optional) Run Ollama for LLM explanations
 ```bash
-# Windows
-winget install Ollama.Ollama
-
-# Pull the model
 ollama pull llama3.2:1b
 ```
 
-### 3. Train Models
-
-```bash
-python training/train_all.py
-```
-
-### 4. Run Application
-
+### 3. Run the app
 ```bash
 python app.py
 ```
 
-### 5. Access Application
+Open: `http://localhost:5000`
 
-- **Web UI**: http://localhost:5000
-- **API Docs**: http://localhost:5000/api/docs
-- **Dashboard**: http://localhost:5000/dashboard
+## API endpoints
+- `POST /analyze` – full analysis (rule-based + DNA + ML prediction + LLM explanation)
+- `POST /quick-check` – quick analysis
+- `POST /analyze-embeddings` – DNA embedding output for a URL
+- `POST /waf/scan` – WAF-style scan
+- `GET /evolution-report` – evolution/pattern report
+- `GET /stats` – system stats
 
----
-
-## API Endpoints
-
-### Full Analysis
-```bash
-POST /analyze
-Content-Type: application/json
-
-{
-    "url": "https://example.com"
-}
-```
-
-### Quick Check
-```bash
-POST /quick-check
-Content-Type: application/json
-
-{
-    "url": "https://example.com"
-}
-```
-
-### Evolution Report
-```bash
-GET /evolution-report
-```
-
-### System Stats
-```bash
-GET /stats
-```
-
----
-
-## Project Structure
-
-```
-Phishingdetectionok/
-├── novel/                          # UNIQUE AI COMPONENTS
-│   ├── dna_encoder.py              # Phishing DNA Encoder (NOVEL)
-│   ├── url_bert.py                 # Custom URL-BERT model (NOVEL)
-│   ├── phish_rag.py                # Multi-modal RAG system (NOVEL)
-│   ├── evolution_engine.py         # Threat evolution tracking (NOVEL)
-│   └── explainer.py                # DNA-based explanations (NOVEL)
-│
-├── core/                           # CORE COMPONENTS
-│   ├── feature_extractor.py        # Feature extraction
-│   └── predictor.py                # Multi-model predictor
-│
-├── training/                       # TRAINING SCRIPTS
-│   └── train_all.py                # Complete training pipeline
-│
-├── data/                           # DATA
-│   ├── dataset_phishing.csv        # Training data
-│   ├── dna_patterns/               # Indexed DNA patterns
-│   └── threat_intel/               # Threat intelligence data
-│
-├── models/                         # SAVED MODELS
-│   ├── url_bert_pretrained.pt      # Pre-trained URL-BERT
-│   ├── url_bert_finetuned.pt       # Fine-tuned for phishing
-│   ├── rnn_phishing_model.h5       # Existing model
-│   ├── tokenizer.pkl
-│   └── scaler.pkl
-│
-├── templates/                      # FRONTEND
-│   ├── index.html                  # Main UI
-│   ├── dashboard.html              # Real-time dashboard
-│   └── api_docs.html               # API documentation
-│
-├── deployment/                     # DEPLOYMENT
-│   ├── Dockerfile
-│   ├── docker-compose.yml
-│   └── .env.example
-│
-├── app.py                          # MAIN APP
-└── requirements.txt                # DEPENDENCIES
-```
-
----
-
-## What Makes This UNIQUE
-
-| Feature | What Exists | What We Built |
-|---------|-------------|---------------|
-| URL Encoding | Standard tokenization | **Phishing DNA Encoder** - URLs as genetic sequences |
-| Language Model | General LLMs applied to phishing | **URL-BERT** - Custom transformer pre-trained on URLs |
-| RAG System | Text-only retrieval | **PhishRAG** - Multi-modal with DNA + Threat Intel |
-| Analysis | Static classification | **Threat Evolution Engine** - Tracks pattern mutations |
-| Explanation | Black-box predictions | **DNA Explainer** - Shows "malicious genes" |
-
----
-
-## Interview Points
-
-### Technical Innovations
-1. "We trained our own BERT model specifically for URLs"
-2. "Our Phishing DNA encoding is patent-worthy novelty"
-3. "Multi-modal RAG retrieves from 3 knowledge sources"
-4. "Threat Evolution Engine tracks pattern mutations like biological evolution"
-5. "Explainable AI shows users exactly which part of URL is malicious"
-
-### Production Features
-1. "Runs entirely locally, no API costs"
-2. "Real-time analysis with <200ms inference"
-3. "Docker deployment ready"
-4. "Comprehensive API with documentation"
-
----
-
-## License
-
-This is a research project. All rights reserved.
-
----
-
-## Acknowledgments
-
-- Built with Flask, PyTorch, TensorFlow, FAISS, Sentence-Transformers
-- Uses Ollama for local LLM inference
-- Inspired by computational biology and cybersecurity research
+## Notes
+- This repository contains both **working detection logic** and **experimental/custom model implementations**.
+- If you submit this as an AI/ML project, include your training/evaluation results (accuracy, precision, recall, F1, confusion matrix) from the notebook/training scripts for the model you report.
+- Some components depend on local environment/tools (e.g., Ollama, TensorFlow/PyTorch setup).

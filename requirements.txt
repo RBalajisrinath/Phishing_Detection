@@ -10,8 +10,9 @@ numpy>=1.24.0
 scikit-learn>=1.3.0
 pandas>=2.0.0
 
-# Deep Learning (PyTorch - for custom models)
+# Deep Learning
 torch>=2.0.0
+tensorflow>=2.13.0
 
 # RAG & Embeddings
 sentence-transformers>=2.2.0

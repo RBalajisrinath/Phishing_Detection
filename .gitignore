@@ -1,28 +1,32 @@
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pt
-*.pth
-*.h5
-*.pkl
-*.npy
-models/
-logs/
-*.log
-.env
-venv/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
 .venv/
-*.egg-info/
-dist/
-build/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
 data/api_keys.json
 data/users.json
-data/evolution_patterns.json
-Phishing_Detect_RNN.ipynb
-dataset_phishing.csv
-rnn_phishing_model.h5
-tokenizer.pkl
-test_fix.py
-test_new_models.py
-static/
-templates/result.html
+
+# Logs / runtime data
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local model/data caches (keep trained artifacts intentionally tracked if needed)
+.pytest_cache/
+.coverage
+htmlcov/
