@@ -1,0 +1,6521 @@
+{
+  "nodes": {
+    "6b091240a07a": {
+      "node_id": "6b091240a07a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.crestonwood.com/router.php",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_0",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 0"
+      },
+      "threat_score": 0.0
+    },
+    "98339aaf8faf": {
+      "node_id": "98339aaf8faf",
+      "node_type": "url",
+      "properties": {
+        "url": "http://shadetreetechnology.com/V4/validation/a111aedc8ae390eabcfa130e041a10a4",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 1"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "b8cc0b4d4a71": {
+      "node_id": "b8cc0b4d4a71",
+      "node_type": "campaign",
+      "properties": {
+        "name": "campaign_1",
+        "description": "URL pattern 1"
+      },
+      "threat_score": 0.4800000000000001
+    },
+    "2d167359e55b": {
+      "node_id": "2d167359e55b",
+      "node_type": "technique",
+      "properties": {
+        "name": "credential_harvesting"
+      },
+      "threat_score": 1.0
+    },
+    "05e229d75f56": {
+      "node_id": "05e229d75f56",
+      "node_type": "technique",
+      "properties": {
+        "name": "impersonation"
+      },
+      "threat_score": 1.0
+    },
+    "a091aeb3ee1f": {
+      "node_id": "a091aeb3ee1f",
+      "node_type": "url",
+      "properties": {
+        "url": "https://support-appleld.com.secureupdate.duilawyeryork.com/ap/89e6a3b4b063b8d/?cmd=_update&dispatch=89e6a3b4b063b8d1b&locale=_",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 2"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "cf42d7096114": {
+      "node_id": "cf42d7096114",
+      "node_type": "campaign",
+      "properties": {
+        "name": "campaign_2",
+        "description": "URL pattern 2"
+      },
+      "threat_score": 0.4000000000000001
+    },
+    "36487d298832": {
+      "node_id": "36487d298832",
+      "node_type": "url",
+      "properties": {
+        "url": "http://rgipt.ac.in",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 3"
+      },
+      "threat_score": 0.0
+    },
+    "17b678b80352": {
+      "node_id": "17b678b80352",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.iracing.com/tracks/gateway-motorsports-park/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_4",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 4"
+      },
+      "threat_score": 0.0
+    },
+    "8047d8b814c7": {
+      "node_id": "8047d8b814c7",
+      "node_type": "url",
+      "properties": {
+        "url": "http://appleid.apple.com-app.es/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 5"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "9b4ce77d2698": {
+      "node_id": "9b4ce77d2698",
+      "node_type": "campaign",
+      "properties": {
+        "name": "campaign_0",
+        "description": "URL pattern 5"
+      },
+      "threat_score": 0.44000000000000006
+    },
+    "16c27248aebb": {
+      "node_id": "16c27248aebb",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.mutuo.it",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 6"
+      },
+      "threat_score": 0.0
+    },
+    "57744fa50860": {
+      "node_id": "57744fa50860",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.shadetreetechnology.com/V4/validation/ba4b8bddd7958ecb8772c836c2969531",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_7",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 7"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ae594eaf2c9a": {
+      "node_id": "ae594eaf2c9a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://vamoaestudiarmedicina.blogspot.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_8",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 8"
+      },
+      "threat_score": 0.0
+    },
+    "9591768b755e": {
+      "node_id": "9591768b755e",
+      "node_type": "url",
+      "properties": {
+        "url": "https://parade.com/425836/joshwigler/the-amazing-race-host-phil-keoghan-previews-the-season-27-premiere/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 9"
+      },
+      "threat_score": 0.0
+    },
+    "ebe7303f6959": {
+      "node_id": "ebe7303f6959",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.astrologyonline.eu/Astro_MemoNew/Profilo.asp",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_10",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 10"
+      },
+      "threat_score": 0.0
+    },
+    "db52f2ac8ef8": {
+      "node_id": "db52f2ac8ef8",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.lifewire.com/tcp-port-21-818146",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_11",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 11"
+      },
+      "threat_score": 0.0
+    },
+    "1537db94a2f5": {
+      "node_id": "1537db94a2f5",
+      "node_type": "url",
+      "properties": {
+        "url": "https://technofizi.net/top-best-mp3-downloader-app-for-android-free-music-download/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_12",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 12"
+      },
+      "threat_score": 0.0
+    },
+    "8d8bc761e188": {
+      "node_id": "8d8bc761e188",
+      "node_type": "url",
+      "properties": {
+        "url": "http://html.house/l7ceeid6.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 13"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "2c3e9ba80ca7": {
+      "node_id": "2c3e9ba80ca7",
+      "node_type": "campaign",
+      "properties": {
+        "name": "campaign_3",
+        "description": "URL pattern 13"
+      },
+      "threat_score": 0.38000000000000006
+    },
+    "c0ab413ab5dc": {
+      "node_id": "c0ab413ab5dc",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.missfiga.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 14"
+      },
+      "threat_score": 0.0
+    },
+    "856ce3bf459f": {
+      "node_id": "856ce3bf459f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://wave.progressfilm.co.uk/time3/?logon=myposte",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_15",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 15"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "20ed558687b7": {
+      "node_id": "20ed558687b7",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.chiefarchitect.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_16",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 16"
+      },
+      "threat_score": 0.0
+    },
+    "eb851f239caa": {
+      "node_id": "eb851f239caa",
+      "node_type": "url",
+      "properties": {
+        "url": "http://beta.kenaidanceta.com/postamok/d39a2/source",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_17",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 17"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "005190d1ee62": {
+      "node_id": "005190d1ee62",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.ktplasmachinery.com/cs/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_18",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 18"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "8d4d2170e307": {
+      "node_id": "8d4d2170e307",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.2345daohang.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_19",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 19"
+      },
+      "threat_score": 0.0
+    },
+    "c7b8d3942f9c": {
+      "node_id": "c7b8d3942f9c",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.game.co.uk/en/games/nintendo-switch/nintendo-switch/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_0",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 20"
+      },
+      "threat_score": 0.0
+    },
+    "0d25a9e9e800": {
+      "node_id": "0d25a9e9e800",
+      "node_type": "url",
+      "properties": {
+        "url": "https://blog.hubspot.com/marketing/email-open-click-rate-benchmark",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_1",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 21"
+      },
+      "threat_score": 0.0
+    },
+    "455a42e1bf0f": {
+      "node_id": "455a42e1bf0f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://batvrms.net/deliver/D2017HL/u.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 22"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "b848b9fc29e2": {
+      "node_id": "b848b9fc29e2",
+      "node_type": "url",
+      "properties": {
+        "url": "http://sophie-world.com/games/port-and-starboard",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 23"
+      },
+      "threat_score": 0.0
+    },
+    "1ef848062a9e": {
+      "node_id": "1ef848062a9e",
+      "node_type": "url",
+      "properties": {
+        "url": "http://support-appleld.com.secureupdate.duilawyeryork.com/ap/bb14d7ff1fcbf29?cmd=_update&dispatch=bb14d7ff1fcbf29bb&locale=_us",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 24"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "d0d977623529": {
+      "node_id": "d0d977623529",
+      "node_type": "campaign",
+      "properties": {
+        "name": "campaign_4",
+        "description": "URL pattern 24"
+      },
+      "threat_score": 0.38000000000000006
+    },
+    "e8fe1cc1a902": {
+      "node_id": "e8fe1cc1a902",
+      "node_type": "url",
+      "properties": {
+        "url": "https://polarklimatsgserver.blogspot.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 25"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6f0fad82ed6d": {
+      "node_id": "6f0fad82ed6d",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.provenancevineyards.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 26"
+      },
+      "threat_score": 0.0
+    },
+    "a73e8005a4c1": {
+      "node_id": "a73e8005a4c1",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.online-tech-tips.com/computer-tips/how-to-change-mac-address/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_7",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 27"
+      },
+      "threat_score": 0.0
+    },
+    "b12f4c463a1a": {
+      "node_id": "b12f4c463a1a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://secureupdate.appleld.com.duilawyeryork.com/ap/88b142e778d73f7",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 28"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "27c381bfa9b0": {
+      "node_id": "27c381bfa9b0",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.inbioma.pe/rechnung-376440790464490488&amp;cgi3-viewkontakt-376440790464490488-007acctpagetype-376440790464490488=4674720-&amp;info@s-und-s-shop.de.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_9",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 29"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "79399f31648a": {
+      "node_id": "79399f31648a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.enkiquotes.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_10",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 30"
+      },
+      "threat_score": 0.0
+    },
+    "54ccc8933b8b": {
+      "node_id": "54ccc8933b8b",
+      "node_type": "url",
+      "properties": {
+        "url": "http://mno.naomigoff.com/Apollo/bc28a52c2070ca93176244f59e1f19c6",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 31"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "90fe02254d11": {
+      "node_id": "90fe02254d11",
+      "node_type": "url",
+      "properties": {
+        "url": "http://xh167894743.el.r.appspot.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_12",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 32"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "21533ab369d9": {
+      "node_id": "21533ab369d9",
+      "node_type": "url",
+      "properties": {
+        "url": "http://dichvuvnpt.com/home/components/com_user/bbtonline.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 33"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "4e1ae8386a43": {
+      "node_id": "4e1ae8386a43",
+      "node_type": "url",
+      "properties": {
+        "url": "https://answers.yahoo.com/question/index?qid=20060914152716AAZTOSo",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 34"
+      },
+      "threat_score": 0.0
+    },
+    "e45d039b4290": {
+      "node_id": "e45d039b4290",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.chiostrodelbramante.it/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 35"
+      },
+      "threat_score": 0.0
+    },
+    "d6472e9ee9fe": {
+      "node_id": "d6472e9ee9fe",
+      "node_type": "url",
+      "properties": {
+        "url": "http://swallowthisbitchpics.com/jpg/www.global.visa.com/myca/oce/emea/action/request_type=un_Activation/visa.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 36"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "907ab9281f15": {
+      "node_id": "907ab9281f15",
+      "node_type": "url",
+      "properties": {
+        "url": "http://yummy-cummy-in-my-tummy.tumblr.com",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 37"
+      },
+      "threat_score": 0.0
+    },
+    "16f45f027502": {
+      "node_id": "16f45f027502",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.j-net.cn/cms",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 38"
+      },
+      "threat_score": 0.0
+    },
+    "9f234d0562d4": {
+      "node_id": "9f234d0562d4",
+      "node_type": "url",
+      "properties": {
+        "url": "http://press-preview.weebly.com",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_19",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 39"
+      },
+      "threat_score": 0.0
+    },
+    "1f5779929cf7": {
+      "node_id": "1f5779929cf7",
+      "node_type": "url",
+      "properties": {
+        "url": "http://realestateinvestordatabase.com/wp-content/plugins/portfolio-cpt/tax/login.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 40"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "48aae8d81373": {
+      "node_id": "48aae8d81373",
+      "node_type": "url",
+      "properties": {
+        "url": "http://vufd.hyperphp.com/amzn",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 41"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "0118b3619c54": {
+      "node_id": "0118b3619c54",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.courgeon-immobilier.fr/wp-content/uploads/2019/07/tpg/9ac6ba30463d0fb7974c06843717284c/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 42"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c5a5f313bbc5": {
+      "node_id": "c5a5f313bbc5",
+      "node_type": "url",
+      "properties": {
+        "url": "http://taccs.hu",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 43"
+      },
+      "threat_score": 0.0
+    },
+    "115b0b7321df": {
+      "node_id": "115b0b7321df",
+      "node_type": "url",
+      "properties": {
+        "url": "http://wiki.openstreetmap.org/wiki/Databases_and_data_access_APIs",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_4",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 44"
+      },
+      "threat_score": 0.0
+    },
+    "4c37c8b76693": {
+      "node_id": "4c37c8b76693",
+      "node_type": "url",
+      "properties": {
+        "url": "https://grassform-my.sharepoint.com/:b:/g/personal/accounts_grassform_co_uk/EYsmX_DhwSVAlooW1ETKf50BIChCl1rrAfmqvTLvySTLQQ?e=UbjoWA",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 45"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6b03e4a06a43": {
+      "node_id": "6b03e4a06a43",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.merriam-webster.com/dictionary/tabloid",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 46"
+      },
+      "threat_score": 0.0
+    },
+    "595108ba511e": {
+      "node_id": "595108ba511e",
+      "node_type": "url",
+      "properties": {
+        "url": "http://hotmailsecure.brilliantbokeh.com/HotmailNEW/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_7",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 47"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "16d0d4181d82": {
+      "node_id": "16d0d4181d82",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.bls.gov/oes/current/oes292035.htm",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_8",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 48"
+      },
+      "threat_score": 0.0
+    },
+    "7e0bcaba75e8": {
+      "node_id": "7e0bcaba75e8",
+      "node_type": "url",
+      "properties": {
+        "url": "http://vaportotal.net/catalog/language/english/product/special/index.php?cid=474fe1ba8fa8cfd26e81532c7baac4a1&amp;SSID=d2b816c9e8292c96546684e342c2e77cd27f39cf",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_9",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 49"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "22fa3475d140": {
+      "node_id": "22fa3475d140",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.123formbuilder.com/form-4850478/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_10",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 50"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "abd8584bce99": {
+      "node_id": "abd8584bce99",
+      "node_type": "url",
+      "properties": {
+        "url": "https://sura.careervidi.com/mot?fg=Z4Nwk2pibWKclbF2k29kaHd1YKCWjJyepKZdaXy0j2lj/koenig-sandra@online.de",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 51"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "8a608d669455": {
+      "node_id": "8a608d669455",
+      "node_type": "url",
+      "properties": {
+        "url": "http://phan.thuchao.free.fr/Hao/YouTube/ba.htm",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_12",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 52"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "4ceb937eaff7": {
+      "node_id": "4ceb937eaff7",
+      "node_type": "url",
+      "properties": {
+        "url": "https://ru.wikipedia.org/wiki/MultiMedia_Card",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_13",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 53"
+      },
+      "threat_score": 0.0
+    },
+    "6ffb38ed86ad": {
+      "node_id": "6ffb38ed86ad",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.astroresidential.co.uk/application/data/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_14",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 54"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "cd468ee171f9": {
+      "node_id": "cd468ee171f9",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.nakamistrad.com/aa/test.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_15",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 55"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "a19989b2349f": {
+      "node_id": "a19989b2349f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.shadetreetechnology.com/V4/validation/44ccd8b487c7fe797dc775e919236002",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 56"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "3877d39361ad": {
+      "node_id": "3877d39361ad",
+      "node_type": "url",
+      "properties": {
+        "url": "http://searchnetworking.techtarget.com/tip/Comparisons-of-coaxial-cable-fiber-optic-cable-and-twisted-pair-cable",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 57"
+      },
+      "threat_score": 0.0
+    },
+    "92812421a5d7": {
+      "node_id": "92812421a5d7",
+      "node_type": "url",
+      "properties": {
+        "url": "https://sites.google.com/site/ilyasdxih",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_18",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 58"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "942897ee4ef0": {
+      "node_id": "942897ee4ef0",
+      "node_type": "url",
+      "properties": {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSedi778KA_QpFW-6VseK02w_qghyAY4KrmhVAHDl-qBzUQytg/viewform",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 59"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "2a325d07e74b": {
+      "node_id": "2a325d07e74b",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.provenancevineyards.com/our-wines",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_0",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 60"
+      },
+      "threat_score": 0.0
+    },
+    "477010299179": {
+      "node_id": "477010299179",
+      "node_type": "url",
+      "properties": {
+        "url": "http://sharedpont77wwjxjx.df.r.appspot.com/wp-content/xp.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 61"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "219814ebe172": {
+      "node_id": "219814ebe172",
+      "node_type": "url",
+      "properties": {
+        "url": "http://support.brother.com/g/s/id/pdf_pub/faq/faq002478/en/Scan_To_FTP.pdf",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_2",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 62"
+      },
+      "threat_score": 0.0
+    },
+    "376f03193ebd": {
+      "node_id": "376f03193ebd",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.excel-easy.com/examples/shortest-path-problem.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 63"
+      },
+      "threat_score": 0.0
+    },
+    "2d1f0048ce25": {
+      "node_id": "2d1f0048ce25",
+      "node_type": "url",
+      "properties": {
+        "url": "https://mailserver67187.uc.r.appspot.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 64"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "f17911d32801": {
+      "node_id": "f17911d32801",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.storybookalpacas.com/account4/index2.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 65"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "23c6e0984e96": {
+      "node_id": "23c6e0984e96",
+      "node_type": "url",
+      "properties": {
+        "url": "https://storage.cloud.google.com/prprhrhprc.appspot.com/index.htm#oncall-infra@eqiom.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_6",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 66"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ef5dd51118fe": {
+      "node_id": "ef5dd51118fe",
+      "node_type": "url",
+      "properties": {
+        "url": "http://stattrek.com/statistics/dictionary.aspx?definition=standard%20error",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_7",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 67"
+      },
+      "threat_score": 0.0
+    },
+    "d51ffc8c4160": {
+      "node_id": "d51ffc8c4160",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.flaticon.com/free-icons/parking_403",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_8",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 68"
+      },
+      "threat_score": 0.0
+    },
+    "82da834b9934": {
+      "node_id": "82da834b9934",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.bobsplans.com/FreeDownloads/RouterTable.pdf",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 69"
+      },
+      "threat_score": 0.0
+    },
+    "e167d9de8ff6": {
+      "node_id": "e167d9de8ff6",
+      "node_type": "url",
+      "properties": {
+        "url": "http://baghira-wupperwolf.de/images/banners/bbtonline/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_10",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 70"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c144153984e1": {
+      "node_id": "c144153984e1",
+      "node_type": "url",
+      "properties": {
+        "url": "https://en.wikipedia.org/wiki/NIC_Bank",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_11",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 71"
+      },
+      "threat_score": 0.0
+    },
+    "af621949261d": {
+      "node_id": "af621949261d",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.history.com/topics/american-civil-war/gettysburg-address",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_12",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 72"
+      },
+      "threat_score": 0.0
+    },
+    "3334ae9bdd65": {
+      "node_id": "3334ae9bdd65",
+      "node_type": "url",
+      "properties": {
+        "url": "http://izvilagkft.hu/wp-content/languages/.../redirect/com.htm",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 73"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6349f1bb617a": {
+      "node_id": "6349f1bb617a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://sloaneandhyde.com/drs/new2015/document.php/index.css",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_14",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 74"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ad8ecc15ef53": {
+      "node_id": "ad8ecc15ef53",
+      "node_type": "url",
+      "properties": {
+        "url": "https://documentos.sfo2.digitaloceanspaces.com/ordem.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_15",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 75"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "bb1c37c3c443": {
+      "node_id": "bb1c37c3c443",
+      "node_type": "url",
+      "properties": {
+        "url": "http://remontka.pro/mac-address/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_16",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 76"
+      },
+      "threat_score": 0.0
+    },
+    "2815919440bf": {
+      "node_id": "2815919440bf",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.motoincontroepoca.com/blog/profile/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_17",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 77"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "be6764601a28": {
+      "node_id": "be6764601a28",
+      "node_type": "url",
+      "properties": {
+        "url": "https://en.wikipedia.org/wiki/Gateway",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 78"
+      },
+      "threat_score": 0.0
+    },
+    "7b3d4c147a08": {
+      "node_id": "7b3d4c147a08",
+      "node_type": "url",
+      "properties": {
+        "url": "http://elexusbettgiris4.blogspot.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 79"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ddcc7222cad5": {
+      "node_id": "ddcc7222cad5",
+      "node_type": "url",
+      "properties": {
+        "url": "http://electricitypak.com/fakt/css/data/16/index.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 80"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "95b05ac0cb46": {
+      "node_id": "95b05ac0cb46",
+      "node_type": "url",
+      "properties": {
+        "url": "http://app66560000.blogspot.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 81"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "918af8d5781d": {
+      "node_id": "918af8d5781d",
+      "node_type": "url",
+      "properties": {
+        "url": "https://twitter.com/mimosagrillclt",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_2",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 82"
+      },
+      "threat_score": 0.0
+    },
+    "67185e9ccbb4": {
+      "node_id": "67185e9ccbb4",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.calculate.co.il/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 83"
+      },
+      "threat_score": 0.0
+    },
+    "7dd61df1efe1": {
+      "node_id": "7dd61df1efe1",
+      "node_type": "url",
+      "properties": {
+        "url": "http://marketinghelper.com.au/themes/sports/wp-content/net/555183669058fb273008595a9393d628/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 84"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "b8924d3b0ecd": {
+      "node_id": "b8924d3b0ecd",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.whio.com/news/local/thief-breaks-into-save-lot-steals-steaks-dayton/dX1YgaOZ7zmj18bPd4tU6L/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_5",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 85"
+      },
+      "threat_score": 0.0
+    },
+    "3503427ca612": {
+      "node_id": "3503427ca612",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.markspcsolution.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 86"
+      },
+      "threat_score": 0.0
+    },
+    "9db8342e0c7e": {
+      "node_id": "9db8342e0c7e",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.mummyandmini.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_7",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 87"
+      },
+      "threat_score": 0.0
+    },
+    "80fbbba9b70f": {
+      "node_id": "80fbbba9b70f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://interimmanagement.uk.com/wp-includes/js/chronopost.fr/suivi/accueil/infos/ifram2.php?Code_Smserror_tapnovcodeSms",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 88"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "e2c6c8a57891": {
+      "node_id": "e2c6c8a57891",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.showplaceicon.com/Browsing/Cinemas/Details/8863",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 89"
+      },
+      "threat_score": 0.0
+    },
+    "bf49778cf894": {
+      "node_id": "bf49778cf894",
+      "node_type": "url",
+      "properties": {
+        "url": "http://securityxploded.com/router-password-kracker.php",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_10",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 90"
+      },
+      "threat_score": 0.0
+    },
+    "a2a92003d836": {
+      "node_id": "a2a92003d836",
+      "node_type": "url",
+      "properties": {
+        "url": "http://hidayat.uz/928375602332311ochttp3A2F2F2Fws2FISAPIdllFM2MContact26item3B14276952031324requestePPd3DwolandgioielliPPP26qidQ-jlc@amahousse.com.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 91"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "795fe3a48785": {
+      "node_id": "795fe3a48785",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.ilovefreesoftware.com/16/featured/5-best-free-network-packet-sniffer.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_12",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 92"
+      },
+      "threat_score": 0.0
+    },
+    "39a861454521": {
+      "node_id": "39a861454521",
+      "node_type": "url",
+      "properties": {
+        "url": "http://mne.edu.vn/wp-includes/Netflix/LoginID/index.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 93"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "834c16933892": {
+      "node_id": "834c16933892",
+      "node_type": "url",
+      "properties": {
+        "url": "https://apshop.vn/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 94"
+      },
+      "threat_score": 0.0
+    },
+    "c709105da68b": {
+      "node_id": "c709105da68b",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.facebook.com/thekeyboardcat",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 95"
+      },
+      "threat_score": 0.0
+    },
+    "417eb3301988": {
+      "node_id": "417eb3301988",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.soul-flower.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_16",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 96"
+      },
+      "threat_score": 0.0
+    },
+    "fec2bc264dc1": {
+      "node_id": "fec2bc264dc1",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.tech-faq.com/mms.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 97"
+      },
+      "threat_score": 0.0
+    },
+    "e4d59e2c56ad": {
+      "node_id": "e4d59e2c56ad",
+      "node_type": "url",
+      "properties": {
+        "url": "http://sniz.porn",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 98"
+      },
+      "threat_score": 0.0
+    },
+    "a1d6f6918922": {
+      "node_id": "a1d6f6918922",
+      "node_type": "url",
+      "properties": {
+        "url": "http://enerclim.com/cs/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 99"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "07809ef3f490": {
+      "node_id": "07809ef3f490",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.inquirelive.co.uk/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_0",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 100"
+      },
+      "threat_score": 0.0
+    },
+    "a215ff86a428": {
+      "node_id": "a215ff86a428",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.skecherstanio.pl/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 101"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "38ca821674de": {
+      "node_id": "38ca821674de",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.wordnik.com/words/blackletter",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_2",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 102"
+      },
+      "threat_score": 0.0
+    },
+    "ad52a0979fa4": {
+      "node_id": "ad52a0979fa4",
+      "node_type": "url",
+      "properties": {
+        "url": "https://bit.ly/2E6D7J1",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_3",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 103"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c44708e74724": {
+      "node_id": "c44708e74724",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.goepsa.com/Old%20Files/yahoo/IDCHECK.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 104"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6ef91a069662": {
+      "node_id": "6ef91a069662",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.noithatchauau.vn/1./db/box/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 105"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "7340cb99ada4": {
+      "node_id": "7340cb99ada4",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.gadgetzone.com.my/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 106"
+      },
+      "threat_score": 0.0
+    },
+    "80205fe4f123": {
+      "node_id": "80205fe4f123",
+      "node_type": "url",
+      "properties": {
+        "url": "http://support-appleld.com.secureupdate.duilawyeryork.com/ap/78816aad8eccc21",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_7",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 107"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "59f2eeb05d54": {
+      "node_id": "59f2eeb05d54",
+      "node_type": "url",
+      "properties": {
+        "url": "http://98.126.214.77/ap/signin?openid.pape.max_auth_age=0&amp;openid.return_to=https://www.amazon.co.jp/?ref_=nav_em_hd_re_signin&amp;openid.identity=http://specs.openid.net/auth/2.0/identifier_select&amp;openid.assoc_handle=jpflex&amp;openid.mode=checkid_setup&amp;key=a@b.c&amp;openid.claimed_id=http://specs.openid.net/auth/2.0/identifier_select&amp;openid.ns=http://specs.openid.net/auth/2.0&amp;&amp;ref_=nav_em_hd_clc_signin",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 108"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "2a7d2691b0c1": {
+      "node_id": "2a7d2691b0c1",
+      "node_type": "url",
+      "properties": {
+        "url": "http://ru.dictionarist.com/iconoclast",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 109"
+      },
+      "threat_score": 0.0
+    },
+    "0517ff5eb836": {
+      "node_id": "0517ff5eb836",
+      "node_type": "url",
+      "properties": {
+        "url": "http://smallbusiness.chron.com/enabling-google-chrome-menu-bar-78783.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_10",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 110"
+      },
+      "threat_score": 0.0
+    },
+    "c26ee766baae": {
+      "node_id": "c26ee766baae",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.aegisit.net/dhl/DHL%20REVENGE%20BY%20ALIBOBO/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 111"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ba448edfa757": {
+      "node_id": "ba448edfa757",
+      "node_type": "url",
+      "properties": {
+        "url": "https://coderwall.com/p/kvzbpa/don-t-use-array-foreach-use-for-instead",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_12",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 112"
+      },
+      "threat_score": 0.0
+    },
+    "028af2edc287": {
+      "node_id": "028af2edc287",
+      "node_type": "url",
+      "properties": {
+        "url": "http://afriquelemou.free.fr/templates/rhuk_milkyway/sdnconconsadf.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 113"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "d05f4f80e76f": {
+      "node_id": "d05f4f80e76f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.wealthdaily.com/articles/nokia-stock/2147",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 114"
+      },
+      "threat_score": 0.0
+    },
+    "dc6fea46c406": {
+      "node_id": "dc6fea46c406",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.emploi-petrole.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 115"
+      },
+      "threat_score": 0.0
+    },
+    "c8cdc46ea835": {
+      "node_id": "c8cdc46ea835",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.lovetheedit.com/postnewo/www.dropbox.com/1223/e7728ac72ee30a7cca85feca45595c67",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 116"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "93939298314f": {
+      "node_id": "93939298314f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://dic.academic.ru/dic.nsf/ruwiki/1425594",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 117"
+      },
+      "threat_score": 0.0
+    },
+    "ac09663e896c": {
+      "node_id": "ac09663e896c",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.biology4kids.com/files/cell2_activetran.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 118"
+      },
+      "threat_score": 0.0
+    },
+    "e2faa7dfe97b": {
+      "node_id": "e2faa7dfe97b",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.m9e4.com/labanquepostale.fr/service-mobile-pass/ac451/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 119"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "fb1a5a2194bf": {
+      "node_id": "fb1a5a2194bf",
+      "node_type": "url",
+      "properties": {
+        "url": "http://union-companies.000webhostapp.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 120"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6259573a72a2": {
+      "node_id": "6259573a72a2",
+      "node_type": "url",
+      "properties": {
+        "url": "https://magalu-crediarioluiza.com/Produto_20203/produto.php?sku=1962067",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 121"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "756540b44157": {
+      "node_id": "756540b44157",
+      "node_type": "url",
+      "properties": {
+        "url": "https://drive.google.com/file/d/1u7ag3FepresW0JRZehtrU5hLGGltMq6P/view?usp=sharing/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 122"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "1a206b2fd3dd": {
+      "node_id": "1a206b2fd3dd",
+      "node_type": "url",
+      "properties": {
+        "url": "http://poligrafiapias.com/Secured-adobe/2b078be1175659f354b82191320e7c51/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_3",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 123"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "f6b6c686b4b8": {
+      "node_id": "f6b6c686b4b8",
+      "node_type": "url",
+      "properties": {
+        "url": "http://pay-pal-deutschland.zxc301.com/029188",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 124"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "361907c1afd3": {
+      "node_id": "361907c1afd3",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.myappwiz.com/home/redirect?targetUrl=https://livraisonspeed01.cloudaccess.host/wp-includes/DHMF0JCT17E1",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 125"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "0f0cca086210": {
+      "node_id": "0f0cca086210",
+      "node_type": "url",
+      "properties": {
+        "url": "https://support-appleld.com.secureupdate.duilawyeryork.com/ap/c05f378d59c6ba8?cmd=_update&dispatch=c05f378d59c6ba805&locale=_US",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_6",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 126"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "3f70f15b37ab": {
+      "node_id": "3f70f15b37ab",
+      "node_type": "url",
+      "properties": {
+        "url": "http://sma.naturealtree.com/mot?jk=Z4NwlHBmcGKEmLqxy5qmnnx0YpGGjIx0fGBkaXy0j2lj/linda.todd7@nhs.net",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_7",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 127"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "fc5c65967284": {
+      "node_id": "fc5c65967284",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.kuchyne-volf.com/obrazky/dinds/alibaba/index/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 128"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c0bddbc4c702": {
+      "node_id": "c0bddbc4c702",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.namecheap.com/domains/registration.aspx",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 129"
+      },
+      "threat_score": 0.0
+    },
+    "867c7a0ca3ef": {
+      "node_id": "867c7a0ca3ef",
+      "node_type": "url",
+      "properties": {
+        "url": "http://littlee.com.au/alibaba/login.alibaba.com.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_10",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 130"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "a716484a7ddc": {
+      "node_id": "a716484a7ddc",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.zeitschriften-abo.de/DE/NVG/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_11",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 131"
+      },
+      "threat_score": 0.0
+    },
+    "ff2dcc9eb14b": {
+      "node_id": "ff2dcc9eb14b",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.gmfs.co.za/js/Gdocs/s/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_12",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 132"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "f77da6efc5f2": {
+      "node_id": "f77da6efc5f2",
+      "node_type": "url",
+      "properties": {
+        "url": "https://security.radware.com/ddos-knowledge-center/DDoSPedia/command-and-control-server/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_13",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 133"
+      },
+      "threat_score": 0.0
+    },
+    "f738f8480431": {
+      "node_id": "f738f8480431",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.iconfinder.com/icons/858729/computer_mouse_icon_computer_mouse_line_icon_mouse_mouse_icon_mouse_line_icon_icon",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 134"
+      },
+      "threat_score": 0.0
+    },
+    "d8f1da42a253": {
+      "node_id": "d8f1da42a253",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.audioenglish.org/dictionary/resolution.htm",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 135"
+      },
+      "threat_score": 0.0
+    },
+    "f0b4a131650c": {
+      "node_id": "f0b4a131650c",
+      "node_type": "url",
+      "properties": {
+        "url": "https://amazon.co.jp.access.usid-9452.mixh.jp/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 136"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c56a20c4f76f": {
+      "node_id": "c56a20c4f76f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://artemisbetguncel.blogspot.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_17",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 137"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ed6384ae3e6e": {
+      "node_id": "ed6384ae3e6e",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.speedcamupdates.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 138"
+      },
+      "threat_score": 0.0
+    },
+    "ba252ea6d93e": {
+      "node_id": "ba252ea6d93e",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.parkwhiz.com/p/new-york-parking/map/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_19",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 139"
+      },
+      "threat_score": 0.0
+    },
+    "377e4124e737": {
+      "node_id": "377e4124e737",
+      "node_type": "url",
+      "properties": {
+        "url": "https://oki.si/pkginfo/change/sitekeyverification.php?origin=cob&check=yes&destination=authentication",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 140"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "6e9eee712381": {
+      "node_id": "6e9eee712381",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.routeralley.com/guides/nat.pdf",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_1",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 141"
+      },
+      "threat_score": 0.0
+    },
+    "b7f111c1b9ea": {
+      "node_id": "b7f111c1b9ea",
+      "node_type": "url",
+      "properties": {
+        "url": "http://transcript.login.2016.getwetusa.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 142"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "46cbf7cd3b8f": {
+      "node_id": "46cbf7cd3b8f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://barbo.sk",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_3",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 143"
+      },
+      "threat_score": 0.0
+    },
+    "f910933a8eae": {
+      "node_id": "f910933a8eae",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.vpi.us/cat5-5e-6-standards.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_4",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 144"
+      },
+      "threat_score": 0.0
+    },
+    "5290ef12b5bf": {
+      "node_id": "5290ef12b5bf",
+      "node_type": "url",
+      "properties": {
+        "url": "http://fitnessista.com/the-perfect-protein-pancake/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_5",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 145"
+      },
+      "threat_score": 0.0
+    },
+    "5dccc63d4bfe": {
+      "node_id": "5dccc63d4bfe",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.condos-at-the-beach.com/home/cad.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_6",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 146"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c18274341440": {
+      "node_id": "c18274341440",
+      "node_type": "url",
+      "properties": {
+        "url": "http://animaldiversity.org/accounts/Mus_musculus/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_7",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 147"
+      },
+      "threat_score": 0.0
+    },
+    "a92bf59f1316": {
+      "node_id": "a92bf59f1316",
+      "node_type": "url",
+      "properties": {
+        "url": "https://eye-lucir.com/?d=",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 148"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "89ab47d256cc": {
+      "node_id": "89ab47d256cc",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.walmart.com/c/ep/cat6-ethernet-cables",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 149"
+      },
+      "threat_score": 0.0
+    },
+    "e52e6ec1c802": {
+      "node_id": "e52e6ec1c802",
+      "node_type": "url",
+      "properties": {
+        "url": "http://science.howstuffworks.com/warp-speed2.htm",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_10",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 150"
+      },
+      "threat_score": 0.0
+    },
+    "75d61912ef00": {
+      "node_id": "75d61912ef00",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.strykertoyhaulers.com/wp-admin/js/online/order.php?email%5Cu003dabuse@euroflightinternational.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 151"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "66ad3a931779": {
+      "node_id": "66ad3a931779",
+      "node_type": "url",
+      "properties": {
+        "url": "http://maanprofessionals.nl//index.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_12",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 152"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "72b22191d4d4": {
+      "node_id": "72b22191d4d4",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.sportshub.com.sg/Directions/Documents/Sports-Hub-Traffic-Brochure.pdf",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_13",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 153"
+      },
+      "threat_score": 0.0
+    },
+    "959f311a9da8": {
+      "node_id": "959f311a9da8",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.srnonline.com/show-clocks",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_14",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 154"
+      },
+      "threat_score": 0.0
+    },
+    "b15cab11229a": {
+      "node_id": "b15cab11229a",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.metal-supply.dk/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 155"
+      },
+      "threat_score": 0.0
+    },
+    "e5d4dc4d75c6": {
+      "node_id": "e5d4dc4d75c6",
+      "node_type": "url",
+      "properties": {
+        "url": "https://uxohd.app.link/rgofF0wPL4",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 156"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "247e2fdb871a": {
+      "node_id": "247e2fdb871a",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.net.com.br/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 157"
+      },
+      "threat_score": 0.0
+    },
+    "3141ef1a60fe": {
+      "node_id": "3141ef1a60fe",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.slideshare.net/ashamsvk/project-report-on-digital-media-marketing",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 158"
+      },
+      "threat_score": 0.0
+    },
+    "9af6ebda67ca": {
+      "node_id": "9af6ebda67ca",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.evostore.com.np/IhrFall63417798752737518&cgi3-ViewKontakt-63417798752737518-007acctpagetype-63417798752737518=68119-problema&info@hoehne-buero.de.html&amp;data=02%7C01%7C%7C179ae50e4c144e3c228508d8170b3349%7C46326bff992841a0baca17c16c94ea99%7C0%7C0%7C637284684151373360&amp;sdata=T2/xt2zovdHmhQ/iQnm9NKstPU%206hPnRkQ4MGebgKZc=&amp",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 159"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "50370b0bed85": {
+      "node_id": "50370b0bed85",
+      "node_type": "url",
+      "properties": {
+        "url": "https://3u8kstpg-97iuu3sdu.vercel.app/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 160"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "d489c98dcc79": {
+      "node_id": "d489c98dcc79",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.metalinjection.net/reviews/album-review-lord-mantis-death-mask",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_1",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 161"
+      },
+      "threat_score": 0.0
+    },
+    "e2d0363df9d3": {
+      "node_id": "e2d0363df9d3",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.youtube.com/user/PING",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_2",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 162"
+      },
+      "threat_score": 0.0
+    },
+    "88d720c4cb59": {
+      "node_id": "88d720c4cb59",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.instohelp.com/assets_flight/libs/bootstrap/cmcst-wl.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_3",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 163"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "67cfae294901": {
+      "node_id": "67cfae294901",
+      "node_type": "url",
+      "properties": {
+        "url": "https://learn.sparkfun.com/tutorials/16",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_4",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 164"
+      },
+      "threat_score": 0.0
+    },
+    "2af646051225": {
+      "node_id": "2af646051225",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.workiva.com/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_5",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 165"
+      },
+      "threat_score": 0.0
+    },
+    "9c2ed59181c6": {
+      "node_id": "9c2ed59181c6",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.jobchannel.ch/",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_6",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 166"
+      },
+      "threat_score": 0.0
+    },
+    "98c0b25c1b5f": {
+      "node_id": "98c0b25c1b5f",
+      "node_type": "url",
+      "properties": {
+        "url": "https://fas.org/sgp/crs/misc/R42078.pdf",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_7",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 167"
+      },
+      "threat_score": 0.0
+    },
+    "cf4fded65e35": {
+      "node_id": "cf4fded65e35",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.neudorf-ole.irv.cc/4B374AA12276932A9FA724E6142E9BD1",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 168"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ff0e759f6a32": {
+      "node_id": "ff0e759f6a32",
+      "node_type": "url",
+      "properties": {
+        "url": "http://rockysite.net/mobile/Login-Acc.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_9",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 169"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "e53bdbc3f7b9": {
+      "node_id": "e53bdbc3f7b9",
+      "node_type": "url",
+      "properties": {
+        "url": "https://safirbetgiristikla.blogspot.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_10",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 170"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "7d73a5faa8da": {
+      "node_id": "7d73a5faa8da",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.matrixlab-examples.com/line-segment.html",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_11",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 171"
+      },
+      "threat_score": 0.0
+    },
+    "cf6ef26f2a8d": {
+      "node_id": "cf6ef26f2a8d",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.slant.co/topics/2404/~file-managers-for-windows",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_12",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 172"
+      },
+      "threat_score": 0.0
+    },
+    "1ed275489625": {
+      "node_id": "1ed275489625",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.computerhope.com/jargon/p/paraport.htm",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_13",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 173"
+      },
+      "threat_score": 0.0
+    },
+    "795dd45f58a6": {
+      "node_id": "795dd45f58a6",
+      "node_type": "url",
+      "properties": {
+        "url": "http://cartetitolare-it.www1.biz/portaleTitolares15/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_14",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 174"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "7715f66b8894": {
+      "node_id": "7715f66b8894",
+      "node_type": "url",
+      "properties": {
+        "url": "http://judithleoni.com/telecom-de/index.php",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_15",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 175"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "aa9d100d351a": {
+      "node_id": "aa9d100d351a",
+      "node_type": "url",
+      "properties": {
+        "url": "http://creditiperhabbogratissicuro100.blogspot.it/2011/02/habbo-crediti-gratis-sicuro-100.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 176"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "be3be5fcd710": {
+      "node_id": "be3be5fcd710",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.apkhere.com/app/com.smartprojects.ramoptimization",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_17",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 177"
+      },
+      "threat_score": 0.0
+    },
+    "bab5f2eb13af": {
+      "node_id": "bab5f2eb13af",
+      "node_type": "url",
+      "properties": {
+        "url": "http://bangla.plus",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 178"
+      },
+      "threat_score": 0.0
+    },
+    "779392fa4295": {
+      "node_id": "779392fa4295",
+      "node_type": "url",
+      "properties": {
+        "url": "https://visitor.constantcontact.com/manage/update/genemail?v=001MDKVK-KV0oGx0m9pen7VfbkCi3JbQH6CxWt2KJR3Sl7ocoW5oVQfUoZzmwKGQRldBj3DIQx_njBG0dZpWmiUe3pcjeVlJWx69PrGVPLH5iJhUKaVM_65A10roateFGYI76L1_HFN7Js=",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_19",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 179"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "648bafb35427": {
+      "node_id": "648bafb35427",
+      "node_type": "url",
+      "properties": {
+        "url": "https://storage.cloud.google.com/user517497679326978.appspot.com/index.html#samsnow@tjsnow.com",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_0",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 180"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "377d29e6c8e3": {
+      "node_id": "377d29e6c8e3",
+      "node_type": "url",
+      "properties": {
+        "url": "http://icloud.com.find.support-lphone.co/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_1",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 181"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "05889146ceeb": {
+      "node_id": "05889146ceeb",
+      "node_type": "url",
+      "properties": {
+        "url": "http://m.hf695.com/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_2",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 182"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "867af87bec4d": {
+      "node_id": "867af87bec4d",
+      "node_type": "url",
+      "properties": {
+        "url": "http://cns-international2.com/r.htm",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_3",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 183"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "69f9b4ef6156": {
+      "node_id": "69f9b4ef6156",
+      "node_type": "url",
+      "properties": {
+        "url": "http://northstaradvisorygroup.com/att/sbc/sbc/sbcglobal.net.htm",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_4",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 184"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "4a63cbd53cc9": {
+      "node_id": "4a63cbd53cc9",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.laviosaviaggi.com/ver/webapps/2635a/websrc",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_5",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 185"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "10e44050479d": {
+      "node_id": "10e44050479d",
+      "node_type": "url",
+      "properties": {
+        "url": "http://secure-login-portal-outlook.el.r.appspot.com/c:/users/user/downloads",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_6",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 186"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c93e6ffb6ba4": {
+      "node_id": "c93e6ffb6ba4",
+      "node_type": "url",
+      "properties": {
+        "url": "https://viatraniver1972.blogspot.be",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_7",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 187"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "8fa9428fd316": {
+      "node_id": "8fa9428fd316",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiC2P6hqevYAhWBqaQKHbbxA4cQFggqMAA&url=http%3A%2F%2Fwww.skatteetaten.no%2Fen%2Fperson%2F&usg=AOvVaw27Bb-ElBmjNVWBcdUaMcxg",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_8",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 188"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "c32385c00038": {
+      "node_id": "c32385c00038",
+      "node_type": "url",
+      "properties": {
+        "url": "https://norecipes.com/japanese-curry-scratch",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_9",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 189"
+      },
+      "threat_score": 0.0
+    },
+    "e587c61afe69": {
+      "node_id": "e587c61afe69",
+      "node_type": "url",
+      "properties": {
+        "url": "http://doc.google.share.pressurecookerindia.com/clients/?7777772e646f632e676f6f676c652e73686172652e7072657373757265636f6f6b6572696e6469612e636f6d.php=",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_10",
+        "campaign": "campaign_0",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 190"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "9bd8c404b379": {
+      "node_id": "9bd8c404b379",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.neutralsources.com/-/re.html",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_11",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 191"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "4b9391ecc65c": {
+      "node_id": "4b9391ecc65c",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.scancity.am/tmp/ibxolb/ibxolb/login/index-html/login/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_12",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 192"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "17b0cd8f48c3": {
+      "node_id": "17b0cd8f48c3",
+      "node_type": "url",
+      "properties": {
+        "url": "https://www.intouchcrm.co.uk/app/settings/signupforms/v/Hosted.aspx?s=F01B6C73-FF67-42B2-A0FC-CB6D6A8F026A",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_13",
+        "campaign": "campaign_3",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 193"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "ca7e6d1de441": {
+      "node_id": "ca7e6d1de441",
+      "node_type": "url",
+      "properties": {
+        "url": "https://bologna.babyloweb.eu/info/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_14",
+        "campaign": "campaign_4",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 194"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "80cc07bb10ae": {
+      "node_id": "80cc07bb10ae",
+      "node_type": "url",
+      "properties": {
+        "url": "https://en.wikipedia.org/wiki/Incorporation_of_the_Bill_of_Rights",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_15",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 195"
+      },
+      "threat_score": 0.0
+    },
+    "9cf713fbab4d": {
+      "node_id": "9cf713fbab4d",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.12yards.ru/wp-content/plugins/ups/ups/ups/UPS.htm",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_16",
+        "campaign": "campaign_1",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 196"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "3fc4578d7583": {
+      "node_id": "3fc4578d7583",
+      "node_type": "url",
+      "properties": {
+        "url": "http://kprealtors.com/ve/",
+        "risk_score": 0.9,
+        "status": "phishing",
+        "pattern_id": "pattern_17",
+        "campaign": "campaign_2",
+        "techniques": [
+          "credential_harvesting",
+          "impersonation"
+        ],
+        "description": "URL pattern 197"
+      },
+      "threat_score": 0.09999999999999999
+    },
+    "56c06796bc6f": {
+      "node_id": "56c06796bc6f",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.abbreviations.com/term/16642",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_18",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 198"
+      },
+      "threat_score": 0.0
+    },
+    "d247c2774aaf": {
+      "node_id": "d247c2774aaf",
+      "node_type": "url",
+      "properties": {
+        "url": "http://www.cnc-club.ru/forum/index.php",
+        "risk_score": 0.1,
+        "status": "legitimate",
+        "pattern_id": "pattern_19",
+        "campaign": "",
+        "techniques": [],
+        "description": "URL pattern 199"
+      },
+      "threat_score": 0.0
+    }
+  },
+  "edges": {
+    "98339aaf8faf": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "b8cc0b4d4a71": [
+      [
+        "98339aaf8faf",
+        0.8,
+        {}
+      ],
+      [
+        "54ccc8933b8b",
+        0.8,
+        {}
+      ],
+      [
+        "d6472e9ee9fe",
+        0.8,
+        {}
+      ],
+      [
+        "48aae8d81373",
+        0.8,
+        {}
+      ],
+      [
+        "abd8584bce99",
+        0.8,
+        {}
+      ],
+      [
+        "a19989b2349f",
+        0.8,
+        {}
+      ],
+      [
+        "477010299179",
+        0.8,
+        {}
+      ],
+      [
+        "23c6e0984e96",
+        0.8,
+        {}
+      ],
+      [
+        "95b05ac0cb46",
+        0.8,
+        {}
+      ],
+      [
+        "a2a92003d836",
+        0.8,
+        {}
+      ],
+      [
+        "a215ff86a428",
+        0.8,
+        {}
+      ],
+      [
+        "c26ee766baae",
+        0.8,
+        {}
+      ],
+      [
+        "c8cdc46ea835",
+        0.8,
+        {}
+      ],
+      [
+        "6259573a72a2",
+        0.8,
+        {}
+      ],
+      [
+        "0f0cca086210",
+        0.8,
+        {}
+      ],
+      [
+        "f0b4a131650c",
+        0.8,
+        {}
+      ],
+      [
+        "5dccc63d4bfe",
+        0.8,
+        {}
+      ],
+      [
+        "75d61912ef00",
+        0.8,
+        {}
+      ],
+      [
+        "e5d4dc4d75c6",
+        0.8,
+        {}
+      ],
+      [
+        "aa9d100d351a",
+        0.8,
+        {}
+      ],
+      [
+        "377d29e6c8e3",
+        0.8,
+        {}
+      ],
+      [
+        "10e44050479d",
+        0.8,
+        {}
+      ],
+      [
+        "9bd8c404b379",
+        0.8,
+        {}
+      ],
+      [
+        "9cf713fbab4d",
+        0.8,
+        {}
+      ]
+    ],
+    "2d167359e55b": [
+      [
+        "98339aaf8faf",
+        0.6,
+        {}
+      ],
+      [
+        "a091aeb3ee1f",
+        0.6,
+        {}
+      ],
+      [
+        "8047d8b814c7",
+        0.6,
+        {}
+      ],
+      [
+        "57744fa50860",
+        0.6,
+        {}
+      ],
+      [
+        "8d8bc761e188",
+        0.6,
+        {}
+      ],
+      [
+        "856ce3bf459f",
+        0.6,
+        {}
+      ],
+      [
+        "eb851f239caa",
+        0.6,
+        {}
+      ],
+      [
+        "005190d1ee62",
+        0.6,
+        {}
+      ],
+      [
+        "455a42e1bf0f",
+        0.6,
+        {}
+      ],
+      [
+        "1ef848062a9e",
+        0.6,
+        {}
+      ],
+      [
+        "e8fe1cc1a902",
+        0.6,
+        {}
+      ],
+      [
+        "b12f4c463a1a",
+        0.6,
+        {}
+      ],
+      [
+        "27c381bfa9b0",
+        0.6,
+        {}
+      ],
+      [
+        "54ccc8933b8b",
+        0.6,
+        {}
+      ],
+      [
+        "90fe02254d11",
+        0.6,
+        {}
+      ],
+      [
+        "21533ab369d9",
+        0.6,
+        {}
+      ],
+      [
+        "d6472e9ee9fe",
+        0.6,
+        {}
+      ],
+      [
+        "1f5779929cf7",
+        0.6,
+        {}
+      ],
+      [
+        "48aae8d81373",
+        0.6,
+        {}
+      ],
+      [
+        "0118b3619c54",
+        0.6,
+        {}
+      ],
+      [
+        "4c37c8b76693",
+        0.6,
+        {}
+      ],
+      [
+        "595108ba511e",
+        0.6,
+        {}
+      ],
+      [
+        "7e0bcaba75e8",
+        0.6,
+        {}
+      ],
+      [
+        "22fa3475d140",
+        0.6,
+        {}
+      ],
+      [
+        "abd8584bce99",
+        0.6,
+        {}
+      ],
+      [
+        "8a608d669455",
+        0.6,
+        {}
+      ],
+      [
+        "6ffb38ed86ad",
+        0.6,
+        {}
+      ],
+      [
+        "cd468ee171f9",
+        0.6,
+        {}
+      ],
+      [
+        "a19989b2349f",
+        0.6,
+        {}
+      ],
+      [
+        "92812421a5d7",
+        0.6,
+        {}
+      ],
+      [
+        "942897ee4ef0",
+        0.6,
+        {}
+      ],
+      [
+        "477010299179",
+        0.6,
+        {}
+      ],
+      [
+        "2d1f0048ce25",
+        0.6,
+        {}
+      ],
+      [
+        "f17911d32801",
+        0.6,
+        {}
+      ],
+      [
+        "23c6e0984e96",
+        0.6,
+        {}
+      ],
+      [
+        "e167d9de8ff6",
+        0.6,
+        {}
+      ],
+      [
+        "3334ae9bdd65",
+        0.6,
+        {}
+      ],
+      [
+        "6349f1bb617a",
+        0.6,
+        {}
+      ],
+      [
+        "ad8ecc15ef53",
+        0.6,
+        {}
+      ],
+      [
+        "2815919440bf",
+        0.6,
+        {}
+      ],
+      [
+        "7b3d4c147a08",
+        0.6,
+        {}
+      ],
+      [
+        "ddcc7222cad5",
+        0.6,
+        {}
+      ],
+      [
+        "95b05ac0cb46",
+        0.6,
+        {}
+      ],
+      [
+        "7dd61df1efe1",
+        0.6,
+        {}
+      ],
+      [
+        "80fbbba9b70f",
+        0.6,
+        {}
+      ],
+      [
+        "a2a92003d836",
+        0.6,
+        {}
+      ],
+      [
+        "39a861454521",
+        0.6,
+        {}
+      ],
+      [
+        "a1d6f6918922",
+        0.6,
+        {}
+      ],
+      [
+        "a215ff86a428",
+        0.6,
+        {}
+      ],
+      [
+        "ad52a0979fa4",
+        0.6,
+        {}
+      ],
+      [
+        "c44708e74724",
+        0.6,
+        {}
+      ],
+      [
+        "6ef91a069662",
+        0.6,
+        {}
+      ],
+      [
+        "80205fe4f123",
+        0.6,
+        {}
+      ],
+      [
+        "59f2eeb05d54",
+        0.6,
+        {}
+      ],
+      [
+        "c26ee766baae",
+        0.6,
+        {}
+      ],
+      [
+        "028af2edc287",
+        0.6,
+        {}
+      ],
+      [
+        "c8cdc46ea835",
+        0.6,
+        {}
+      ],
+      [
+        "e2faa7dfe97b",
+        0.6,
+        {}
+      ],
+      [
+        "fb1a5a2194bf",
+        0.6,
+        {}
+      ],
+      [
+        "6259573a72a2",
+        0.6,
+        {}
+      ],
+      [
+        "756540b44157",
+        0.6,
+        {}
+      ],
+      [
+        "1a206b2fd3dd",
+        0.6,
+        {}
+      ],
+      [
+        "f6b6c686b4b8",
+        0.6,
+        {}
+      ],
+      [
+        "361907c1afd3",
+        0.6,
+        {}
+      ],
+      [
+        "0f0cca086210",
+        0.6,
+        {}
+      ],
+      [
+        "3f70f15b37ab",
+        0.6,
+        {}
+      ],
+      [
+        "fc5c65967284",
+        0.6,
+        {}
+      ],
+      [
+        "867c7a0ca3ef",
+        0.6,
+        {}
+      ],
+      [
+        "ff2dcc9eb14b",
+        0.6,
+        {}
+      ],
+      [
+        "f0b4a131650c",
+        0.6,
+        {}
+      ],
+      [
+        "c56a20c4f76f",
+        0.6,
+        {}
+      ],
+      [
+        "377e4124e737",
+        0.6,
+        {}
+      ],
+      [
+        "b7f111c1b9ea",
+        0.6,
+        {}
+      ],
+      [
+        "5dccc63d4bfe",
+        0.6,
+        {}
+      ],
+      [
+        "a92bf59f1316",
+        0.6,
+        {}
+      ],
+      [
+        "75d61912ef00",
+        0.6,
+        {}
+      ],
+      [
+        "66ad3a931779",
+        0.6,
+        {}
+      ],
+      [
+        "e5d4dc4d75c6",
+        0.6,
+        {}
+      ],
+      [
+        "9af6ebda67ca",
+        0.6,
+        {}
+      ],
+      [
+        "50370b0bed85",
+        0.6,
+        {}
+      ],
+      [
+        "88d720c4cb59",
+        0.6,
+        {}
+      ],
+      [
+        "cf4fded65e35",
+        0.6,
+        {}
+      ],
+      [
+        "ff0e759f6a32",
+        0.6,
+        {}
+      ],
+      [
+        "e53bdbc3f7b9",
+        0.6,
+        {}
+      ],
+      [
+        "795dd45f58a6",
+        0.6,
+        {}
+      ],
+      [
+        "7715f66b8894",
+        0.6,
+        {}
+      ],
+      [
+        "aa9d100d351a",
+        0.6,
+        {}
+      ],
+      [
+        "779392fa4295",
+        0.6,
+        {}
+      ],
+      [
+        "648bafb35427",
+        0.6,
+        {}
+      ],
+      [
+        "377d29e6c8e3",
+        0.6,
+        {}
+      ],
+      [
+        "05889146ceeb",
+        0.6,
+        {}
+      ],
+      [
+        "867af87bec4d",
+        0.6,
+        {}
+      ],
+      [
+        "69f9b4ef6156",
+        0.6,
+        {}
+      ],
+      [
+        "4a63cbd53cc9",
+        0.6,
+        {}
+      ],
+      [
+        "10e44050479d",
+        0.6,
+        {}
+      ],
+      [
+        "c93e6ffb6ba4",
+        0.6,
+        {}
+      ],
+      [
+        "8fa9428fd316",
+        0.6,
+        {}
+      ],
+      [
+        "e587c61afe69",
+        0.6,
+        {}
+      ],
+      [
+        "9bd8c404b379",
+        0.6,
+        {}
+      ],
+      [
+        "4b9391ecc65c",
+        0.6,
+        {}
+      ],
+      [
+        "17b0cd8f48c3",
+        0.6,
+        {}
+      ],
+      [
+        "ca7e6d1de441",
+        0.6,
+        {}
+      ],
+      [
+        "9cf713fbab4d",
+        0.6,
+        {}
+      ],
+      [
+        "3fc4578d7583",
+        0.6,
+        {}
+      ]
+    ],
+    "05e229d75f56": [
+      [
+        "98339aaf8faf",
+        0.6,
+        {}
+      ],
+      [
+        "a091aeb3ee1f",
+        0.6,
+        {}
+      ],
+      [
+        "8047d8b814c7",
+        0.6,
+        {}
+      ],
+      [
+        "57744fa50860",
+        0.6,
+        {}
+      ],
+      [
+        "8d8bc761e188",
+        0.6,
+        {}
+      ],
+      [
+        "856ce3bf459f",
+        0.6,
+        {}
+      ],
+      [
+        "eb851f239caa",
+        0.6,
+        {}
+      ],
+      [
+        "005190d1ee62",
+        0.6,
+        {}
+      ],
+      [
+        "455a42e1bf0f",
+        0.6,
+        {}
+      ],
+      [
+        "1ef848062a9e",
+        0.6,
+        {}
+      ],
+      [
+        "e8fe1cc1a902",
+        0.6,
+        {}
+      ],
+      [
+        "b12f4c463a1a",
+        0.6,
+        {}
+      ],
+      [
+        "27c381bfa9b0",
+        0.6,
+        {}
+      ],
+      [
+        "54ccc8933b8b",
+        0.6,
+        {}
+      ],
+      [
+        "90fe02254d11",
+        0.6,
+        {}
+      ],
+      [
+        "21533ab369d9",
+        0.6,
+        {}
+      ],
+      [
+        "d6472e9ee9fe",
+        0.6,
+        {}
+      ],
+      [
+        "1f5779929cf7",
+        0.6,
+        {}
+      ],
+      [
+        "48aae8d81373",
+        0.6,
+        {}
+      ],
+      [
+        "0118b3619c54",
+        0.6,
+        {}
+      ],
+      [
+        "4c37c8b76693",
+        0.6,
+        {}
+      ],
+      [
+        "595108ba511e",
+        0.6,
+        {}
+      ],
+      [
+        "7e0bcaba75e8",
+        0.6,
+        {}
+      ],
+      [
+        "22fa3475d140",
+        0.6,
+        {}
+      ],
+      [
+        "abd8584bce99",
+        0.6,
+        {}
+      ],
+      [
+        "8a608d669455",
+        0.6,
+        {}
+      ],
+      [
+        "6ffb38ed86ad",
+        0.6,
+        {}
+      ],
+      [
+        "cd468ee171f9",
+        0.6,
+        {}
+      ],
+      [
+        "a19989b2349f",
+        0.6,
+        {}
+      ],
+      [
+        "92812421a5d7",
+        0.6,
+        {}
+      ],
+      [
+        "942897ee4ef0",
+        0.6,
+        {}
+      ],
+      [
+        "477010299179",
+        0.6,
+        {}
+      ],
+      [
+        "2d1f0048ce25",
+        0.6,
+        {}
+      ],
+      [
+        "f17911d32801",
+        0.6,
+        {}
+      ],
+      [
+        "23c6e0984e96",
+        0.6,
+        {}
+      ],
+      [
+        "e167d9de8ff6",
+        0.6,
+        {}
+      ],
+      [
+        "3334ae9bdd65",
+        0.6,
+        {}
+      ],
+      [
+        "6349f1bb617a",
+        0.6,
+        {}
+      ],
+      [
+        "ad8ecc15ef53",
+        0.6,
+        {}
+      ],
+      [
+        "2815919440bf",
+        0.6,
+        {}
+      ],
+      [
+        "7b3d4c147a08",
+        0.6,
+        {}
+      ],
+      [
+        "ddcc7222cad5",
+        0.6,
+        {}
+      ],
+      [
+        "95b05ac0cb46",
+        0.6,
+        {}
+      ],
+      [
+        "7dd61df1efe1",
+        0.6,
+        {}
+      ],
+      [
+        "80fbbba9b70f",
+        0.6,
+        {}
+      ],
+      [
+        "a2a92003d836",
+        0.6,
+        {}
+      ],
+      [
+        "39a861454521",
+        0.6,
+        {}
+      ],
+      [
+        "a1d6f6918922",
+        0.6,
+        {}
+      ],
+      [
+        "a215ff86a428",
+        0.6,
+        {}
+      ],
+      [
+        "ad52a0979fa4",
+        0.6,
+        {}
+      ],
+      [
+        "c44708e74724",
+        0.6,
+        {}
+      ],
+      [
+        "6ef91a069662",
+        0.6,
+        {}
+      ],
+      [
+        "80205fe4f123",
+        0.6,
+        {}
+      ],
+      [
+        "59f2eeb05d54",
+        0.6,
+        {}
+      ],
+      [
+        "c26ee766baae",
+        0.6,
+        {}
+      ],
+      [
+        "028af2edc287",
+        0.6,
+        {}
+      ],
+      [
+        "c8cdc46ea835",
+        0.6,
+        {}
+      ],
+      [
+        "e2faa7dfe97b",
+        0.6,
+        {}
+      ],
+      [
+        "fb1a5a2194bf",
+        0.6,
+        {}
+      ],
+      [
+        "6259573a72a2",
+        0.6,
+        {}
+      ],
+      [
+        "756540b44157",
+        0.6,
+        {}
+      ],
+      [
+        "1a206b2fd3dd",
+        0.6,
+        {}
+      ],
+      [
+        "f6b6c686b4b8",
+        0.6,
+        {}
+      ],
+      [
+        "361907c1afd3",
+        0.6,
+        {}
+      ],
+      [
+        "0f0cca086210",
+        0.6,
+        {}
+      ],
+      [
+        "3f70f15b37ab",
+        0.6,
+        {}
+      ],
+      [
+        "fc5c65967284",
+        0.6,
+        {}
+      ],
+      [
+        "867c7a0ca3ef",
+        0.6,
+        {}
+      ],
+      [
+        "ff2dcc9eb14b",
+        0.6,
+        {}
+      ],
+      [
+        "f0b4a131650c",
+        0.6,
+        {}
+      ],
+      [
+        "c56a20c4f76f",
+        0.6,
+        {}
+      ],
+      [
+        "377e4124e737",
+        0.6,
+        {}
+      ],
+      [
+        "b7f111c1b9ea",
+        0.6,
+        {}
+      ],
+      [
+        "5dccc63d4bfe",
+        0.6,
+        {}
+      ],
+      [
+        "a92bf59f1316",
+        0.6,
+        {}
+      ],
+      [
+        "75d61912ef00",
+        0.6,
+        {}
+      ],
+      [
+        "66ad3a931779",
+        0.6,
+        {}
+      ],
+      [
+        "e5d4dc4d75c6",
+        0.6,
+        {}
+      ],
+      [
+        "9af6ebda67ca",
+        0.6,
+        {}
+      ],
+      [
+        "50370b0bed85",
+        0.6,
+        {}
+      ],
+      [
+        "88d720c4cb59",
+        0.6,
+        {}
+      ],
+      [
+        "cf4fded65e35",
+        0.6,
+        {}
+      ],
+      [
+        "ff0e759f6a32",
+        0.6,
+        {}
+      ],
+      [
+        "e53bdbc3f7b9",
+        0.6,
+        {}
+      ],
+      [
+        "795dd45f58a6",
+        0.6,
+        {}
+      ],
+      [
+        "7715f66b8894",
+        0.6,
+        {}
+      ],
+      [
+        "aa9d100d351a",
+        0.6,
+        {}
+      ],
+      [
+        "779392fa4295",
+        0.6,
+        {}
+      ],
+      [
+        "648bafb35427",
+        0.6,
+        {}
+      ],
+      [
+        "377d29e6c8e3",
+        0.6,
+        {}
+      ],
+      [
+        "05889146ceeb",
+        0.6,
+        {}
+      ],
+      [
+        "867af87bec4d",
+        0.6,
+        {}
+      ],
+      [
+        "69f9b4ef6156",
+        0.6,
+        {}
+      ],
+      [
+        "4a63cbd53cc9",
+        0.6,
+        {}
+      ],
+      [
+        "10e44050479d",
+        0.6,
+        {}
+      ],
+      [
+        "c93e6ffb6ba4",
+        0.6,
+        {}
+      ],
+      [
+        "8fa9428fd316",
+        0.6,
+        {}
+      ],
+      [
+        "e587c61afe69",
+        0.6,
+        {}
+      ],
+      [
+        "9bd8c404b379",
+        0.6,
+        {}
+      ],
+      [
+        "4b9391ecc65c",
+        0.6,
+        {}
+      ],
+      [
+        "17b0cd8f48c3",
+        0.6,
+        {}
+      ],
+      [
+        "ca7e6d1de441",
+        0.6,
+        {}
+      ],
+      [
+        "9cf713fbab4d",
+        0.6,
+        {}
+      ],
+      [
+        "3fc4578d7583",
+        0.6,
+        {}
+      ]
+    ],
+    "a091aeb3ee1f": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "cf42d7096114": [
+      [
+        "a091aeb3ee1f",
+        0.8,
+        {}
+      ],
+      [
+        "57744fa50860",
+        0.8,
+        {}
+      ],
+      [
+        "eb851f239caa",
+        0.8,
+        {}
+      ],
+      [
+        "455a42e1bf0f",
+        0.8,
+        {}
+      ],
+      [
+        "90fe02254d11",
+        0.8,
+        {}
+      ],
+      [
+        "0118b3619c54",
+        0.8,
+        {}
+      ],
+      [
+        "595108ba511e",
+        0.8,
+        {}
+      ],
+      [
+        "8a608d669455",
+        0.8,
+        {}
+      ],
+      [
+        "2815919440bf",
+        0.8,
+        {}
+      ],
+      [
+        "80205fe4f123",
+        0.8,
+        {}
+      ],
+      [
+        "756540b44157",
+        0.8,
+        {}
+      ],
+      [
+        "3f70f15b37ab",
+        0.8,
+        {}
+      ],
+      [
+        "ff2dcc9eb14b",
+        0.8,
+        {}
+      ],
+      [
+        "c56a20c4f76f",
+        0.8,
+        {}
+      ],
+      [
+        "b7f111c1b9ea",
+        0.8,
+        {}
+      ],
+      [
+        "66ad3a931779",
+        0.8,
+        {}
+      ],
+      [
+        "05889146ceeb",
+        0.8,
+        {}
+      ],
+      [
+        "c93e6ffb6ba4",
+        0.8,
+        {}
+      ],
+      [
+        "4b9391ecc65c",
+        0.8,
+        {}
+      ],
+      [
+        "3fc4578d7583",
+        0.8,
+        {}
+      ]
+    ],
+    "8047d8b814c7": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "9b4ce77d2698": [
+      [
+        "8047d8b814c7",
+        0.8,
+        {}
+      ],
+      [
+        "856ce3bf459f",
+        0.8,
+        {}
+      ],
+      [
+        "e8fe1cc1a902",
+        0.8,
+        {}
+      ],
+      [
+        "1f5779929cf7",
+        0.8,
+        {}
+      ],
+      [
+        "4c37c8b76693",
+        0.8,
+        {}
+      ],
+      [
+        "22fa3475d140",
+        0.8,
+        {}
+      ],
+      [
+        "cd468ee171f9",
+        0.8,
+        {}
+      ],
+      [
+        "f17911d32801",
+        0.8,
+        {}
+      ],
+      [
+        "e167d9de8ff6",
+        0.8,
+        {}
+      ],
+      [
+        "ad8ecc15ef53",
+        0.8,
+        {}
+      ],
+      [
+        "ddcc7222cad5",
+        0.8,
+        {}
+      ],
+      [
+        "6ef91a069662",
+        0.8,
+        {}
+      ],
+      [
+        "fb1a5a2194bf",
+        0.8,
+        {}
+      ],
+      [
+        "361907c1afd3",
+        0.8,
+        {}
+      ],
+      [
+        "867c7a0ca3ef",
+        0.8,
+        {}
+      ],
+      [
+        "377e4124e737",
+        0.8,
+        {}
+      ],
+      [
+        "50370b0bed85",
+        0.8,
+        {}
+      ],
+      [
+        "e53bdbc3f7b9",
+        0.8,
+        {}
+      ],
+      [
+        "7715f66b8894",
+        0.8,
+        {}
+      ],
+      [
+        "648bafb35427",
+        0.8,
+        {}
+      ],
+      [
+        "4a63cbd53cc9",
+        0.8,
+        {}
+      ],
+      [
+        "e587c61afe69",
+        0.8,
+        {}
+      ]
+    ],
+    "57744fa50860": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "8d8bc761e188": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "2c3e9ba80ca7": [
+      [
+        "8d8bc761e188",
+        0.8,
+        {}
+      ],
+      [
+        "005190d1ee62",
+        0.8,
+        {}
+      ],
+      [
+        "b12f4c463a1a",
+        0.8,
+        {}
+      ],
+      [
+        "21533ab369d9",
+        0.8,
+        {}
+      ],
+      [
+        "92812421a5d7",
+        0.8,
+        {}
+      ],
+      [
+        "3334ae9bdd65",
+        0.8,
+        {}
+      ],
+      [
+        "80fbbba9b70f",
+        0.8,
+        {}
+      ],
+      [
+        "39a861454521",
+        0.8,
+        {}
+      ],
+      [
+        "ad52a0979fa4",
+        0.8,
+        {}
+      ],
+      [
+        "59f2eeb05d54",
+        0.8,
+        {}
+      ],
+      [
+        "028af2edc287",
+        0.8,
+        {}
+      ],
+      [
+        "1a206b2fd3dd",
+        0.8,
+        {}
+      ],
+      [
+        "fc5c65967284",
+        0.8,
+        {}
+      ],
+      [
+        "a92bf59f1316",
+        0.8,
+        {}
+      ],
+      [
+        "88d720c4cb59",
+        0.8,
+        {}
+      ],
+      [
+        "cf4fded65e35",
+        0.8,
+        {}
+      ],
+      [
+        "867af87bec4d",
+        0.8,
+        {}
+      ],
+      [
+        "8fa9428fd316",
+        0.8,
+        {}
+      ],
+      [
+        "17b0cd8f48c3",
+        0.8,
+        {}
+      ]
+    ],
+    "856ce3bf459f": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "eb851f239caa": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "005190d1ee62": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "455a42e1bf0f": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "1ef848062a9e": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "d0d977623529": [
+      [
+        "1ef848062a9e",
+        0.8,
+        {}
+      ],
+      [
+        "27c381bfa9b0",
+        0.8,
+        {}
+      ],
+      [
+        "7e0bcaba75e8",
+        0.8,
+        {}
+      ],
+      [
+        "6ffb38ed86ad",
+        0.8,
+        {}
+      ],
+      [
+        "942897ee4ef0",
+        0.8,
+        {}
+      ],
+      [
+        "2d1f0048ce25",
+        0.8,
+        {}
+      ],
+      [
+        "6349f1bb617a",
+        0.8,
+        {}
+      ],
+      [
+        "7b3d4c147a08",
+        0.8,
+        {}
+      ],
+      [
+        "7dd61df1efe1",
+        0.8,
+        {}
+      ],
+      [
+        "a1d6f6918922",
+        0.8,
+        {}
+      ],
+      [
+        "c44708e74724",
+        0.8,
+        {}
+      ],
+      [
+        "e2faa7dfe97b",
+        0.8,
+        {}
+      ],
+      [
+        "f6b6c686b4b8",
+        0.8,
+        {}
+      ],
+      [
+        "9af6ebda67ca",
+        0.8,
+        {}
+      ],
+      [
+        "ff0e759f6a32",
+        0.8,
+        {}
+      ],
+      [
+        "795dd45f58a6",
+        0.8,
+        {}
+      ],
+      [
+        "779392fa4295",
+        0.8,
+        {}
+      ],
+      [
+        "69f9b4ef6156",
+        0.8,
+        {}
+      ],
+      [
+        "ca7e6d1de441",
+        0.8,
+        {}
+      ]
+    ],
+    "e8fe1cc1a902": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "b12f4c463a1a": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "27c381bfa9b0": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "54ccc8933b8b": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "90fe02254d11": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "21533ab369d9": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "d6472e9ee9fe": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "1f5779929cf7": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "48aae8d81373": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "0118b3619c54": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "4c37c8b76693": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "595108ba511e": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "7e0bcaba75e8": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "22fa3475d140": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "abd8584bce99": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "8a608d669455": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "6ffb38ed86ad": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "cd468ee171f9": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "a19989b2349f": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "92812421a5d7": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "942897ee4ef0": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "477010299179": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "2d1f0048ce25": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "f17911d32801": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "23c6e0984e96": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "e167d9de8ff6": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "3334ae9bdd65": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "6349f1bb617a": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ad8ecc15ef53": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "2815919440bf": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "7b3d4c147a08": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ddcc7222cad5": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "95b05ac0cb46": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "7dd61df1efe1": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "80fbbba9b70f": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "a2a92003d836": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "39a861454521": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "a1d6f6918922": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "a215ff86a428": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ad52a0979fa4": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "c44708e74724": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "6ef91a069662": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "80205fe4f123": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "59f2eeb05d54": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "c26ee766baae": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "028af2edc287": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "c8cdc46ea835": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "e2faa7dfe97b": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "fb1a5a2194bf": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "6259573a72a2": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "756540b44157": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "1a206b2fd3dd": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "f6b6c686b4b8": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "361907c1afd3": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "0f0cca086210": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "3f70f15b37ab": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "fc5c65967284": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "867c7a0ca3ef": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ff2dcc9eb14b": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "f0b4a131650c": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "c56a20c4f76f": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "377e4124e737": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "b7f111c1b9ea": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "5dccc63d4bfe": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "a92bf59f1316": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "75d61912ef00": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "66ad3a931779": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "e5d4dc4d75c6": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "9af6ebda67ca": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "50370b0bed85": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "88d720c4cb59": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "cf4fded65e35": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ff0e759f6a32": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "e53bdbc3f7b9": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "795dd45f58a6": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "7715f66b8894": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "aa9d100d351a": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "779392fa4295": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "648bafb35427": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "377d29e6c8e3": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "05889146ceeb": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "867af87bec4d": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "69f9b4ef6156": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "4a63cbd53cc9": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "10e44050479d": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "c93e6ffb6ba4": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "8fa9428fd316": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "e587c61afe69": [
+      [
+        "9b4ce77d2698",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "9bd8c404b379": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "4b9391ecc65c": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "17b0cd8f48c3": [
+      [
+        "2c3e9ba80ca7",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "ca7e6d1de441": [
+      [
+        "d0d977623529",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "9cf713fbab4d": [
+      [
+        "b8cc0b4d4a71",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ],
+    "3fc4578d7583": [
+      [
+        "cf42d7096114",
+        0.8,
+        {}
+      ],
+      [
+        "2d167359e55b",
+        0.6,
+        {}
+      ],
+      [
+        "05e229d75f56",
+        0.6,
+        {}
+      ]
+    ]
+  }
+}

@@ -30,3 +30,6 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Duplicate local copy (canonical dataset is in data/dataset_phishing.csv)
+/dataset_phishing.csv

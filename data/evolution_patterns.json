@@ -1,0 +1,412 @@
+[
+  {
+    "pattern_id": "c0f345a0cb2e",
+    "pattern_name": "360_courses_pattern",
+    "first_seen": "2026-08-04T19:32:00.845207",
+    "last_seen": "2026-08-04T19:32:00.845207",
+    "mutation_count": 1,
+    "variants": [
+      "https://360.verandalearning.com/courses/"
+    ],
+    "keywords": [
+      "verandalearning"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "7c1ccda2cc28",
+    "pattern_name": "360__pattern",
+    "first_seen": "2026-08-04T19:33:15.495023",
+    "last_seen": "2026-08-04T19:33:15.495023",
+    "mutation_count": 1,
+    "variants": [
+      "https://360.verandalearning.com/"
+    ],
+    "keywords": [
+      "verandalearning"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "1d5920f4b44b",
+    "pattern_name": "google__pattern",
+    "first_seen": "2026-08-04T20:20:47.864179",
+    "last_seen": "2026-08-06T12:34:28.810942",
+    "mutation_count": 16,
+    "variants": [
+      "http://google.com"
+    ],
+    "keywords": [
+      "google"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "714a3553a821",
+    "pattern_name": "paypal-login_verify_pattern",
+    "first_seen": "2026-08-04T20:20:57.288393",
+    "last_seen": "2026-08-05T19:40:51.029691",
+    "mutation_count": 11,
+    "variants": [
+      "http://paypal-login.secure.update-account.tk/verify"
+    ],
+    "keywords": [
+      "verify",
+      "account",
+      "update-account",
+      "secure",
+      "paypal-login",
+      "login",
+      "update",
+      "paypal"
+    ],
+    "risk_score": 0.7500000000000002,
+    "active": true
+  },
+  {
+    "pattern_id": "8691218eb260",
+    "pattern_name": "micros0ft-support-verify_login_pattern",
+    "first_seen": "2026-08-04T20:49:36.474861",
+    "last_seen": "2026-08-05T19:40:42.294650",
+    "mutation_count": 12,
+    "variants": [
+      "http://micros0ft-support-verify.account-locked.xyz/login"
+    ],
+    "keywords": [
+      "verify",
+      "micros0ft-support-verify",
+      "account",
+      "login",
+      "account-locked"
+    ],
+    "risk_score": 0.6500000000000001,
+    "active": true
+  },
+  {
+    "pattern_id": "e4a1f49d5766",
+    "pattern_name": "secure-banking-authenticate_verify.php_pattern",
+    "first_seen": "2026-08-04T20:49:44.753682",
+    "last_seen": "2026-08-04T20:54:47.797025",
+    "mutation_count": 3,
+    "variants": [
+      "http://secure-banking-authenticate.netau.net/verify.php"
+    ],
+    "keywords": [
+      "verify",
+      "banking",
+      "auth",
+      "secure-banking-authenticate",
+      "netau",
+      "secure"
+    ],
+    "risk_score": 0.6000000000000001,
+    "active": true
+  },
+  {
+    "pattern_id": "bdcbe51e6f33",
+    "pattern_name": "amazon-order-confirm_claim-prize_pattern",
+    "first_seen": "2026-08-04T20:49:53.850101",
+    "last_seen": "2026-08-04T20:54:57.275440",
+    "mutation_count": 3,
+    "variants": [
+      "http://amazon-order-confirm.tk/claim-prize"
+    ],
+    "keywords": [
+      "amazon-order-confirm",
+      "amazon",
+      "confirm"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "8ebb81ecf559",
+    "pattern_name": "netflix-billing-update_update-payment_pattern",
+    "first_seen": "2026-08-04T20:50:07.346137",
+    "last_seen": "2026-08-05T19:36:49.452469",
+    "mutation_count": 10,
+    "variants": [
+      "http://netflix-billing-update.club/update-payment"
+    ],
+    "keywords": [
+      "update",
+      "club",
+      "netflix",
+      "netflix-billing-update"
+    ],
+    "risk_score": 0.55,
+    "active": true
+  },
+  {
+    "pattern_id": "54257f4427d0",
+    "pattern_name": "apple-id-locked_unlock-now_pattern",
+    "first_seen": "2026-08-04T20:50:18.975700",
+    "last_seen": "2026-08-05T19:36:54.951116",
+    "mutation_count": 9,
+    "variants": [
+      "http://apple-id-locked.top/unlock-now"
+    ],
+    "keywords": [
+      "apple",
+      "apple-id-locked"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "465f7f8831e4",
+    "pattern_name": "wikipedia__pattern",
+    "first_seen": "2026-08-04T20:50:28.458456",
+    "last_seen": "2026-08-05T19:41:27.535744",
+    "mutation_count": 10,
+    "variants": [
+      "http://wikipedia.org"
+    ],
+    "keywords": [
+      "wikipedia"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "99cd2175108d",
+    "pattern_name": "github__pattern",
+    "first_seen": "2026-08-04T20:50:37.862743",
+    "last_seen": "2026-08-05T19:41:21.893860",
+    "mutation_count": 10,
+    "variants": [
+      "https://github.com"
+    ],
+    "keywords": [
+      "github"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "d0cc85b26f2c",
+    "pattern_name": "stackoverflow__pattern",
+    "first_seen": "2026-08-04T20:50:47.285702",
+    "last_seen": "2026-08-04T20:55:35.454268",
+    "mutation_count": 3,
+    "variants": [
+      "http://stackoverflow.com"
+    ],
+    "keywords": [
+      "stackoverflow"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "10744bec888f",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:07:13.632412",
+    "last_seen": "2026-08-06T12:45:45.749743",
+    "mutation_count": 16,
+    "variants": [
+      "http://www.gooogle.com"
+    ],
+    "keywords": [
+      "gooogle"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "e9d910f31ab0",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:10:19.743031",
+    "last_seen": "2026-08-05T19:36:22.195174",
+    "mutation_count": 8,
+    "variants": [
+      "http://www.faceb00k.com"
+    ],
+    "keywords": [
+      "faceb00k"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "6a55e36a5fa6",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:10:28.295426",
+    "last_seen": "2026-08-05T19:40:29.149828",
+    "mutation_count": 11,
+    "variants": [
+      "http://www.amaz0n.com"
+    ],
+    "keywords": [
+      "amaz0n"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "21a399f73ebf",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:10:37.143833",
+    "last_seen": "2026-08-05T19:13:06.037603",
+    "mutation_count": 2,
+    "variants": [
+      "http://www.mircosoft.com"
+    ],
+    "keywords": [
+      "mircosoft"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "d5e1881e4a2e",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:10:45.791597",
+    "last_seen": "2026-08-05T19:40:36.791822",
+    "mutation_count": 11,
+    "variants": [
+      "http://www.paypa1.com"
+    ],
+    "keywords": [
+      "paypa1"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "9c5b41dfbcc8",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:10:54.470766",
+    "last_seen": "2026-08-05T19:13:22.481062",
+    "mutation_count": 2,
+    "variants": [
+      "http://www.githhub.com"
+    ],
+    "keywords": [
+      "githhub"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "5353b4a1f3a8",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:11:03.516474",
+    "last_seen": "2026-08-05T19:13:31.180226",
+    "mutation_count": 2,
+    "variants": [
+      "http://www.youtuube.com"
+    ],
+    "keywords": [
+      "youtuube"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "6ebc20ba393d",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-05T19:11:12.691739",
+    "last_seen": "2026-08-05T19:13:38.565449",
+    "mutation_count": 2,
+    "variants": [
+      "http://www.linkdin.com"
+    ],
+    "keywords": [
+      "linkdin"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "2343ec78a04c",
+    "pattern_name": "facebook__pattern",
+    "first_seen": "2026-08-05T19:11:29.260447",
+    "last_seen": "2026-08-05T19:34:35.038381",
+    "mutation_count": 8,
+    "variants": [
+      "https://facebook.com"
+    ],
+    "keywords": [
+      "facebook"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "a2a828386438",
+    "pattern_name": "amazon__pattern",
+    "first_seen": "2026-08-05T19:11:38.268490",
+    "last_seen": "2026-08-05T19:14:01.039705",
+    "mutation_count": 2,
+    "variants": [
+      "http://amazon.com"
+    ],
+    "keywords": [
+      "amazon"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "31e607a4ce47",
+    "pattern_name": "192_login_pattern",
+    "first_seen": "2026-08-05T19:19:27.944201",
+    "last_seen": "2026-08-05T19:40:58.433789",
+    "mutation_count": 8,
+    "variants": [
+      "http://192.168.1.1/login"
+    ],
+    "keywords": [
+      "login"
+    ],
+    "risk_score": 0.8500000000000001,
+    "active": true
+  },
+  {
+    "pattern_id": "5a27c8417ff1",
+    "pattern_name": "bit_3xyz_pattern",
+    "first_seen": "2026-08-05T19:19:35.990734",
+    "last_seen": "2026-08-05T19:41:06.228722",
+    "mutation_count": 8,
+    "variants": [
+      "http://bit.ly/3xyz"
+    ],
+    "keywords": [],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "ccf2485fd429",
+    "pattern_name": "www_in_pattern",
+    "first_seen": "2026-08-06T11:20:25.650741",
+    "last_seen": "2026-08-06T11:20:25.650741",
+    "mutation_count": 1,
+    "variants": [
+      "https://www.linkedin.com/in/parthiduraisamy/"
+    ],
+    "keywords": [
+      "linkedin"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  },
+  {
+    "pattern_id": "5b08e294dfac",
+    "pattern_name": "www__pattern",
+    "first_seen": "2026-08-06T12:31:21.159033",
+    "last_seen": "2026-08-06T12:31:21.159033",
+    "mutation_count": 1,
+    "variants": [
+      "http://www.go0gle.com"
+    ],
+    "keywords": [
+      "go0gle"
+    ],
+    "risk_score": 0.5,
+    "active": true
+  }
+]
