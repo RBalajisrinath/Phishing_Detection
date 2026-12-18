@@ -33,53 +33,81 @@ class PhishingPredictor:
         
         self._load_models()
     
+    def _resolve_path(self, *candidates):
+        """Return the first existing path from candidates."""
+        for path in candidates:
+            if path and os.path.exists(path):
+                return path
+        return None
+
     def _load_models(self):
         """Load all available models"""
+        root_dir = os.path.dirname(self.models_dir) if os.path.basename(self.models_dir).lower() == "models" else "."
+
         # Try to load RNN model
-        rnn_path = os.path.join(self.models_dir, "rnn_phishing_model.h5")
-        if os.path.exists(rnn_path):
+        rnn_path = self._resolve_path(
+            os.path.join(self.models_dir, "rnn_phishing_model.h5"),
+            os.path.join(root_dir, "rnn_phishing_model.h5"),
+            "rnn_phishing_model.h5",
+        )
+        if rnn_path:
             try:
-                import keras
+                try:
+                    import keras
+                except Exception:
+                    from tensorflow import keras
                 self.rnn_model = keras.saving.load_model(rnn_path)
-                print("RNN model loaded successfully")
+                print(f"RNN model loaded successfully ({rnn_path})")
             except Exception as e:
                 print(f"Could not load RNN model: {e}")
-        
+
         # Try to load scaler
-        scaler_path = os.path.join(self.models_dir, "scaler.pkl")
-        if os.path.exists(scaler_path):
+        scaler_path = self._resolve_path(
+            os.path.join(self.models_dir, "scaler.pkl"),
+            os.path.join(root_dir, "scaler.pkl"),
+            "scaler.pkl",
+        )
+        if scaler_path:
             try:
                 import joblib
                 with open(scaler_path, 'rb') as f:
                     self.scaler = joblib.load(f)
-                print("Scaler loaded successfully")
+                print(f"Scaler loaded successfully ({scaler_path})")
             except Exception as e:
                 print(f"Could not load scaler: {e}")
-        
+
         # Try to load tokenizer
-        tokenizer_path = os.path.join(self.models_dir, "tokenizer.pkl")
-        if os.path.exists(tokenizer_path):
+        tokenizer_path = self._resolve_path(
+            os.path.join(self.models_dir, "tokenizer.pkl"),
+            os.path.join(root_dir, "tokenizer.pkl"),
+            "tokenizer.pkl",
+        )
+        if tokenizer_path:
             try:
                 import joblib
                 with open(tokenizer_path, 'rb') as f:
                     self.tokenizer = joblib.load(f)
-                print("Tokenizer loaded successfully")
+                print(f"Tokenizer loaded successfully ({tokenizer_path})")
             except Exception as e:
                 print(f"Could not load tokenizer: {e}")
-        
+
         # Try to load URL-BERT
-        bert_path = os.path.join(self.models_dir, "url_bert_finetuned.pt")
-        if os.path.exists(bert_path):
+        bert_path = self._resolve_path(
+            os.path.join(self.models_dir, "url_bert_finetuned.pt"),
+            os.path.join(root_dir, "url_bert_finetuned.pt"),
+            "url_bert_finetuned.pt",
+        )
+        if bert_path:
             try:
                 import torch
-                from novel.url_bert import URLBert, URLBertConfig, URLTokenizer
-                
-                checkpoint = torch.load(bert_path, map_location='cpu')
+                from novel.url_bert import URLBert, URLBertConfig
+
+                checkpoint = torch.load(bert_path, map_location='cpu', weights_only=False)
                 config = URLBertConfig(**checkpoint.get('config', {}))
                 self.url_bert = URLBert(config)
                 self.url_bert.load_state_dict(checkpoint['model_state_dict'])
                 self.url_bert.eval()
-                print("URL-BERT model loaded successfully")
+                print(f"URL-BERT model loaded successfully ({bert_path})")
             except Exception as e:
                 print(f"Could not load URL-BERT: {e}")
     

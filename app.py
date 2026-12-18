@@ -185,9 +185,18 @@ def analyze_url():
         
         # Run real analysis
         result = real_analyzer.analyze(url)
+
+        # ML model prediction (RNN/URL-BERT/DNA features when available)
+        ml_prediction = None
+        try:
+            dna_sequence = dna_encoder.encode(url)
+            ml_prediction = predictor.predict_combined(url, dna_features=dna_sequence.to_feature_vector())
+            result['ml_prediction'] = ml_prediction
+        except Exception as ml_error:
+            result['ml_prediction'] = {'available': False, 'error': str(ml_error)}
+            dna_sequence = dna_encoder.encode(url)
         
         # Add DNA encoding
-        dna_sequence = dna_encoder.encode(url)
         result['dna'] = {
             'sequence': dna_sequence.full_sequence[:100],
             'mutation_score': dna_sequence.mutation_score,
@@ -237,6 +246,14 @@ def quick_check():
         
         # Run quick analysis
         result = real_analyzer.analyze(url)
+
+        # Optional ML prediction
+        ml_prediction = None
+        try:
+            dna_sequence = dna_encoder.encode(url)
+            ml_prediction = predictor.predict_combined(url, dna_features=dna_sequence.to_feature_vector())
+        except Exception:
+            ml_prediction = None
         
         # Log analysis
         audit_logger.log_analysis(
@@ -247,14 +264,17 @@ def quick_check():
             user_id=getattr(g, 'user_id', None)
         )
         
-        return jsonify({
+        response = {
             'url': url,
             'verdict': result['verdict'],
             'confidence': result['confidence'],
             'risk_score': result['confidence'],
             'risk_level': result['risk_level'],
-            'model_used': 'Rule-based + LLM Analysis'
-        })
+            'model_used': 'Rule-based + LLM Analysis (+ ML predictor when available)'
+        }
+        if ml_prediction:
+            response['ml_prediction'] = ml_prediction
+        return jsonify(response)
         
     except Exception as e:
         return jsonify({'error': str(e)}), 500
@@ -382,8 +402,8 @@ def security_info():
         },
         'detection': {
             'dataset_size': 11430,
-            'accuracy': '100%',
-            'features': 87
+            'features': 87,
+            'note': 'Evaluation metrics depend on the trained model/dataset split; see README/training scripts.'
         }
     })
 
